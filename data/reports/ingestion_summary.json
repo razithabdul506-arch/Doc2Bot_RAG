@@ -1,0 +1,102 @@
+[
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_11C74AF3",
+    "filename": "2017_OGMP-Appendix-A_CCAC.pdf",
+    "page_count": 20,
+    "total_chars": 47928,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_737866BC",
+    "filename": "2017_OGMP-TGD1-Pneumatic-controls-and-pumps_CCAC.pdf",
+    "page_count": 20,
+    "total_chars": 56835,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_1FD64963",
+    "filename": "2017_OGMP-TGD2-Fugitives_CCAC.pdf",
+    "page_count": 19,
+    "total_chars": 42871,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_47CA8E73",
+    "filename": "2017_OGMP-TGD3-Centrifugal-Compressors_CCAC.pdf",
+    "page_count": 13,
+    "total_chars": 38931,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_5000F1EE",
+    "filename": "2017_OGMP-TGD4-Reciprocating-Compressors_CCAC.pdf",
+    "page_count": 10,
+    "total_chars": 32747,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_08A73B27",
+    "filename": "2017_OGMP-TGD5-Glycol-Dehydrators_CCAC.pdf",
+    "page_count": 10,
+    "total_chars": 24733,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_1F9015F0",
+    "filename": "2017_OGMP-TGD6-Storage-Tanks_CCAC.pdf",
+    "page_count": 13,
+    "total_chars": 38913,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_286711A8",
+    "filename": "2017_OGMP-TGD7-Liquids-unloading_CCAC.pdf",
+    "page_count": 18,
+    "total_chars": 43056,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_BB3CC387",
+    "filename": "2017_OGMP-TGD8-Well-completions_CCAC.pdf",
+    "page_count": 8,
+    "total_chars": 22072,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  },
+  {
+    "action": "skipped_duplicate",
+    "doc_id": "DOC_62748E02",
+    "filename": "2017_OGMP-TGD9-Casinghead-venting_CCAC.pdf",
+    "page_count": 10,
+    "total_chars": 26690,
+    "pdf_type": "born_digital",
+    "ocr_pages": [],
+    "status": "ingested"
+  }
+]

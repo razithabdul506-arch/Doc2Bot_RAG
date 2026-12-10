@@ -1,0 +1,500 @@
+{
+  "doc_id": "DOC_62748E02",
+  "filename": "2017_OGMP-TGD9-Casinghead-venting_CCAC.pdf",
+  "page_count": 10,
+  "body_font_size": 11.0,
+  "text_blocks": [
+    {
+      "block_id": "DOC_62748E02_P001_TXT0001",
+      "doc_id": "DOC_62748E02",
+      "page": 1,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": true,
+      "font_size": 12.7,
+      "text": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "bbox": [
+        188.81,
+        92.57,
+        429.15,
+        106.61
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P001_TXT0002",
+      "doc_id": "DOC_62748E02",
+      "page": 1,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 11.2,
+      "text": "CASINGHEAD GAS VENTING Introduction This document provides technical guidance to Partners of the CCAC Oil and Gas Methane Partnership (OGMP). It is one in a series describing a core source of methane emissions from oil and natural gas production operations. The guidance documents introduce suggested methodologies for quantifying methane emissions from specific sources and describe established mitigation options that Partners should reference when determining if the source is “mitigated.”1 The OGMP recognizes that the equipment and processes described in these documents are found in a variety of oil and gas operations, including onshore, offshore, and remote operations, and the way in which the emissions are quantified and mitigated may vary across locations and operational environments. As such, operational conditions, as well as logistical, safety, and cost considerations, must be evaluated on a case-by-case basis. The OGMP assumes that methane emission mitigation actions that require shut-downs of non-redundant equipment/processes (e.g., that would stop operations) would be carried out during regularly scheduled maintenance activities, unless the Partner deems the corrective action to be worthy of an early/additional shut-down. Description of Source Casinghead gas is gas that collects in the annular space between the casing and tubing in an oil well. Usually beneficial, casinghead gas forces the produced oil up the tubing. In a mature oil well equipped with a beam pump or electric submersible pump, however, this gas can begin restricting oil flow, decreasing a well’s production by vapor locking the pump. Combined with the backpressure of an oil well’s surface equipment, pressure from casinghead gas can severely restrict production. Partners must remove casinghead gas pressure build-up in a well’s annular space to maintain production. One of the methods to do this is to vent the casinghead gas to the atmosphere at or near the wellhead. Casinghead gas venting can occur, and may be mitigated, in a variety of ways. Partners are encouraged to identify and deploy appropriate controls for each oil well. Some options include those listed in the following Table 9.1. For the purposes of the OGMP, Partners will quantify and evaluate for mitigation any configuration presented in Table 9.1 that is identified as “unmitigated” for methane emissions, as described in the sections below. Even for “mitigated” configurations, Partners should evaluate the system to ensure that it is functioning properly and minimizing methane emission levels. Possible equipment failures resulting from improperly functioning systems include a well compressor malfunction, a VRU malfunction, or an extinguished flare. Moreover, Partners should evaluate gases routed to a flare (flow rate, composition) to estimate methane emissions resulting from the flare combustion efficiency.",
+      "bbox": [
+        72.02,
+        109.61,
+        542.62,
+        660.7
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P002_TXT0003",
+      "doc_id": "DOC_62748E02",
+      "page": 2,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 10.5,
+      "text": "A Expected emissions levels if mitigation option is in place and functioning properly (e.g., flare is not extinguished, etc.). Quantification Methodology To ensure consistent quantification of annual, volumetric, casinghead gas venting emissions and comparable evaluation of mitigation options, the OGMP recommends that Partners use one of the following two quantification methodologies: direct measurement or engineering calculation. In principle, direct measurement is the most accurate method for quantifying methane emissions.3 With direct measurement, Partners can be more certain of emissions levels and economic costs and benefits (i.e., value of gas saved). As such, measurement is highly encouraged whenever possible. Individual Partners may choose an alternative quantification methodology if judged to be more accurate by the Partner; in this case, the Partner should document and explain the alternative methodology in the Annual Report.  Direct Measurement4: These methodologies give the flow rate for total gas, which is then converted to methane flow rate using the methane content of the gas. The methane flow rate then needs to be extrapolated over the",
+      "bbox": [
+        72.02,
+        367.07,
+        542.62,
+        592.42
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P003_TXT0004",
+      "doc_id": "DOC_62748E02",
+      "page": 3,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 11.0,
+      "text": "entire year. The annual volume of methane emissions is calculated by multiplying the measured methane flow rate by the operating hours of the well. Determining the point where the casinghead gas is being vented is essential so that accurate measurements can be taken. Typically, an oil wellhead has a designated gas vent line for casinghead gas. Each wellhead setup is unique, however, and a wellhead could have multiple lines for venting casinghead gas. Partners should confirm the locations of all lines before measuring casinghead gas. Recommended measurement tools include the following:",
+      "bbox": [
+        90.02,
+        91.82,
+        542.62,
+        210.26
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P003_TXT0005",
+      "doc_id": "DOC_62748E02",
+      "page": 3,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 10.9,
+      "text": " Turbine meter.  Hotwire anemometer.  Vane anemometer. Viewing all gas lines with an infrared leak-imaging camera (designed to visually identify hydrocarbon emissions) during venting of casinghead gas will also help to identify potential fugitive leak emissions. For more details regarding each measurement and detection tool, including applicability and measurement methods, please refer to Appendix A.  Engineering Calculation: An engineering calculation relies on a representative sample of well production taken with no casinghead gas venting: i.e. capture all gas and oil entering the well casing. This may be more costly and less accurate than direct measurement, given the sampling method can affect the production rate and composition. From this sample a gas/oil ratio (GOR) may be determined. For mature wells, Partners should use the estimated well’s producing GOR (scf/bbl or scm/bbl) multiplied by the production rate of oil per year (bbl/year) and the methane content of the gas to estimate annual methane emissions. Oil wells with casinghead gas venting are typically mature and thus pump nearly “dead” crude from the reservoir. This crude contains a very small amount of dissolved gas, most of which escapes into the casing before the crude is pumped up the tubing to the surface. Periodic venting the casinghead gas often is necessary to avoid vapor locking the down-hole pump. Mitigation Option A – Install compressors/VRUs to capture casinghead gas. Partners have found that using a small wellhead reciprocating compressor can facilitate recovery of previously vented casinghead gas to sell or to use on site as fuel. Drawing down the casing pressure can also increase oil production. Traditionally, companies have used a skid-mounted compressor to recover vented gas. Ideally, the compressor would maintain the casinghead gas pressure as close as possible to zero pounds per square inch gauge (psig) without pulling a vacuum. Maintaining a constant zero pressure helps stabilize the oil line pressure and reduces fluctuations in flow. When feasible, multiple wells can be connected to a single compressor to optimize cost. Partners can use either a wellhead reciprocating compressor or a VRU to recover casinghead gas. Depending on the characteristics and the destination of the recovered gas, one of these options might make more sense than the other. A typical VRU is designed to maintain a suction pressure nearatmospheric pressure. For wet-screw, rotary-vane, or scroll-type, single-stage compressors, the discharge is limited to about 100 psig (7 kg/cm2) by the compression ratio. If the gas destination is at a pressure greater than 100 psig (7 kg/cm2), Partner will need to use two-stage compression with intercooling, which might require a reciprocating compressor.",
+      "bbox": [
+        72.02,
+        210.44,
+        542.62,
+        709.56
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P004_TXT0006",
+      "doc_id": "DOC_62748E02",
+      "page": 4,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 10.8,
+      "text": "Operational Considerations For capturing wet casinghead gas at near-atmospheric pressure, a skid-mounted VRU type wellhead compressor is best. Viable compressor types include rotary-vane, rotary-screw, and scroll. For high compression ratios, such as a strong vacuum on the casing or high discharge pressure or both, Partners can use two- or three-stage compression. Rotary-vane compressors generally have proven to be the most cost-effective when handling small volumes of casinghead gas. Casinghead gas typically is wet because it flashes off from the underground oil reservoir that has a specific gravity of around 0.85 (16 gallons of liquid per Mscf gas)5 (2.1 liters liquid per scm gas). Both rotary-vane and scroll compressors can handle wet gas effectively, but reciprocating compressors generally cannot, so the first stage in multi-stage compression should be one that handles wet gas effectively. All compressors, and all compression stages in multistage compressors, must have a suction scrubber to handle liquid slugs. Skid-mounted compressors can be powered by an electric motor or a combustion engine, typically ranging from 10 to 200 horsepower (HP). The availability of a power source, either electricity or fuel gas, primarily determines which option is more viable. If electricity is not available, a beam-mounted compressor is an option. Beam-mounted compressors use the mechanical energy from a well’s rod pumping unit to pull gas from the casing and discharge it into a flow line. These compressors can be single- or double-acting (able to compress on both strokes). Not all wells respond favorably to reduced casinghead pressure, and there is no quick means to predict the response. Companies might want to test some wells in a reservoir before they purchase or lease compression equipment to determine how the wells will respond. If the response is favorable, testing also can confirm whether the increased productivity is temporary or sustained. Every well and reservoir have different characteristics. Specific gravity, gas volume, and pressure of the discharge line for the casinghead gas are some critical factors that Partners should consider when purchasing or designing a wellhead compressor or VRU. Even wells from the same formation can respond differently to casinghead gas capture, which also points to the need for testing. A general guideline is if oil production increases remain constant 30 to 45 days after testing, venting casinghead gas is appropriate. Experience has shown that casinghead gas capture typically is more successful for wells with water or carbon dioxide floods. Wells with enhanced oil recovery (where produced gas can be reinjected into the reservoir) also are good candidates for casinghead gas capture. One vendor estimated that approximately 65 percent of mature oil wells are appropriate for casinghead gas capture.6 To avoid a large pressure drop, the compressor or VRU should not be placed too far from the wellhead. In some situations, a compressor or VRU can be linked to multiple wells. The connected wells should be located near each other and have similar surface pressures. This will help ensure the compressor or VRU pulls on the wells equally, allowing their surface pressures to be closer to zero psig (zero kg/cm2) gauge pressure. Also, the closer the wells are to each other and to the compressor or VRU, the smaller the pressure drop will be in the suction flow lines. Partners should take into consideration for this option, however, that depending on a single unit could be problematic when the compressor or VRU is down for repair or maintenance, and gas from several wells requires venting.",
+      "bbox": [
+        72.02,
+        91.82,
+        542.62,
+        666.82
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P005_TXT0007",
+      "doc_id": "DOC_62748E02",
+      "page": 5,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 11.0,
+      "text": "The compressor or VRU to capture casinghead gas would be installed when the well is down. When the adequate sales gas line capacity and/or existing infrastructure for recovered gas is available, the installation requires:",
+      "bbox": [
+        72.02,
+        91.82,
+        542.62,
+        129.62
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P005_TXT0008",
+      "doc_id": "DOC_62748E02",
+      "page": 5,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 10.7,
+      "text": " Piping.  Equipment to treat liquids (e.g., drip pots, suction scrubber, gas/liquid separator).  Pressure regulators.  Wellhead compressor or VRU system (includes suction scrubber/separator; compressor7; liquid transfer pump; electric programmable logic controller (PLC); associated discharge piping, instruments, valves, and controls). Methane Emission Reduction Estimate In general, Partners can reduce methane emission from casinghead gas venting by approximately 95 percent after implementing this project.8 Theoretically, compressors or VRUs can recover nearly all casinghead vapors, an operating factor of 95 percent allows for 5 percent annual compressor downtime due to maintenance. Economic Considerations The major costs associated with this project are:",
+      "bbox": [
+        72.02,
+        129.8,
+        542.62,
+        333.41
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P005_TXT0009",
+      "doc_id": "DOC_62748E02",
+      "page": 5,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 9.4,
+      "text": " Equipment costs of compressor package/VRU system, piping, liquid treatment equipment, pressure regulators.  Installation costs.  Annual operating and maintenance (O&M) costs for electricity or fuel. Costs will vary among well sites and depend on the compressor type/size, piping distance from the wellhead to the compressor, and distance from the compressor to the destination for the gas. The following scenario example is taken from the Natural Gas STAR technical document Install Compressors to Capture Casinghead Gas.9 Capital costs for connecting casinghead gas to a new compressor would be approximately $12,500 for a 30-HP electric rotary compressor capable of delivering up to 200 Mscf (5.7 Mscm) of gas per day10 into a 100-psig (7 kg/cm2) sales line.11,12 Installation costs are assumed to be 1.5 times the equipment cost, bringing the total implementation cost to nearly $32,000.13 Additional operating costs would include the electricity to power the compressor, which (assuming the compressor operates for half the year and electricity costs $0.075 per kilowatt-hour (kWh)) would bring the annual operating costs to $7,350.14 7 Typically electric-driven rotary vane, rotary screw, or scroll compressor. For more information, see Technical Document Number 6 for a description of Hydrocarbon Liquid Storage Tanks. 8 EPA. 40 CFR Part 60, Subpart OOOO: Oil and Natural Gas Sector: New Source Performance Standards and National Emission Standards for Hazardous Air Pollutants Reviews. Final Rule. pg. 49526. August 16, 2012. http://www.gpo.gov/fdsys/pkg/FR2012-08-16/pdf/2012-16806.pdf. 9 EPA. PRO #702: Install Compressors to Capture Casinghead Gas. June 2016. https://www.epa.gov/sites/production/files/2016-06/documents/installcompressors.pdf. 10 Assumes design capacity is double the average vapor recovery rate. 11 EPA. Lessons Learned: Installing Vapor Recovery Units on Storage Tanks. pg. 5. June 2016. https://www.epa.gov/sites/production/files/2016-06/documents/ll_final_vap.pdf. 12 EPA. PRO #702: Install Compressors to Capture Casinghead Gas. pgs. 1, 2. 2016. https://www.epa.gov/sites/production/files/2016-06/documents/installcompressors.pdf. 13 Ibid. 14 Ibid.",
+      "bbox": [
+        72.02,
+        333.59,
+        542.62,
+        719.85
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P006_TXT0010",
+      "doc_id": "DOC_62748E02",
+      "page": 6,
+      "content_type": "text",
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 9:",
+      "is_heading": false,
+      "font_size": 11.0,
+      "text": "The primary benefit of this project is the additional revenue received from the increased oil production. Secondary benefits include the sales of previously uncollected associated gas and the reduction in emissions. As illustrated in the example in Table 9.2, the value of the recovered gas would be $104,800 annually based on a gas price of $3 per thousand Standard cubic feet (Mscf) - a quick payback for this project. The value of the increased oil production, however, is likely to be even greater.",
+      "bbox": [
+        72.02,
+        91.82,
+        542.61,
+        169.94
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P006_TXT0011",
+      "doc_id": "DOC_62748E02",
+      "page": 6,
+      "content_type": "text",
+      "section": "Table 9.2: Project Costs and Savings for Casinghead Vent Gas Recovery with a Compressor (Example",
+      "is_heading": true,
+      "font_size": 11.0,
+      "text": "Table 9.2: Project Costs and Savings for Casinghead Vent Gas Recovery with a Compressor (Example",
+      "bbox": [
+        78.74,
+        172.34,
+        535.75,
+        183.38
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P007_TXT0012",
+      "doc_id": "DOC_62748E02",
+      "page": 7,
+      "content_type": "text",
+      "section": "Table 9.2: Project Costs and Savings for Casinghead Vent Gas Recovery with a Compressor (Example",
+      "is_heading": false,
+      "font_size": 10.3,
+      "text": " Piping.  Pressure regulators. Methane Emission Reduction Estimate Theoretically, VRUs can recover nearly all casinghead vapors routed to a storage tank. Based on a VRU operating factor of 95 percent (allowing 5 percent annual downtime of the VRU for maintenance), Partners can expect to reduce methane emissions by up to 95 percent after implementing this technology.16 Economic Considerations Costs for routing casinghead gas to a VRU would be approximately $4,300.17 Additional operating costs include the increased electricity consumption, reported by Partners to be approximately $3,400 per year (at $0.075 per kWh).18 As with a newly installed compressor or VRU, cost savings would derive from increased oil production and the capture and sale of previously vented gas. For annual gas savings of 7,800 Mscf (221 Mcm) at $3 per Mscf, the value of the recovered gas would be $23,400. The value of this recovered gas would help pay back the additional electricity and piping costs for this project and the value of the increased oil production is likely to be even greater. For more information, see the Natural Gas STAR technical document Connect Casing to Vapor Recovery Unit (https://www.epa.gov/sites/production/files/201606/documents/connectcasingtovaporrecoveryunit.pdf). Mitigation Option C – Route casinghead gas to flare. Two possible scenarios for this project are: route to an existing flare or route to a newly installed flare. If an existing flare is within reasonable proximity, however, this scenario is preferred, as routing casinghead gas to an existing flare, provided operational and safety conditions allow, rather than installing a new one is easier and lower cost for Partners. The more casinghead vents that can be routed to a single flare will help improve project viability, in terms of cost versus methane reductions achieved, in addition to other benefits. Partners should route casinghead gas to a recovery outlet whenever possible; sending the gas to a flare should be a last resort. Additionally, in some cases a lit flare might have higher greenhouse gas emissions than an unlit flare, (i.e. taking into account the safety flaring: purge gas and pilot gas burned to ensure the safe operation of the flare), which Partners should take into account when considering implementing this project. Operational Considerations A wellhead can have a flare stack for emergency releases, blowdowns, etc. For this project, if a flare is installed, all that would then be required is additional piping to route the casinghead gas vent to the flare. If no flare exists, however, Partners will have to install one. Partners should also consider proximity of the flare to the well(s) when deciding to implement this project. 16 EPA. 40 CFR Part 60, Subpart OOOO: Oil and Natural Gas Sector: New Source Performance Standards and National Emission Standards for Hazardous Air Pollutants Reviews. Final Rule. pg. 49526. August 16, 2012. http://www.gpo.gov/fdsys/pkg/FR2012-08-16/pdf/2012-16806.pdf. 17 EPA. PRO #701: Connect Casing to Vapor Recovery Unit. pgs. 1, 2. 2016. https://www.epa.gov/sites/production/files/201606/documents/connectcasingtovaporrecoveryunit.pdf. 18 Ibid.",
+      "bbox": [
+        72.02,
+        89.6,
+        542.62,
+        719.85
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P008_TXT0013",
+      "doc_id": "DOC_62748E02",
+      "page": 8,
+      "content_type": "text",
+      "section": "Table 9.2: Project Costs and Savings for Casinghead Vent Gas Recovery with a Compressor (Example",
+      "is_heading": false,
+      "font_size": 11.0,
+      "text": "Partners would connect casinghead gas to the flare during downtime to minimize incremental production loss. The connection requires installing:",
+      "bbox": [
+        72.02,
+        91.82,
+        542.53,
+        116.18
+      ]
+    },
+    {
+      "block_id": "DOC_62748E02_P008_TXT0014",
+      "doc_id": "DOC_62748E02",
+      "page": 8,
+      "content_type": "text",
+      "section": "Table 9.2: Project Costs and Savings for Casinghead Vent Gas Recovery with a Compressor (Example",
+      "is_heading": false,
+      "font_size": 10.7,
+      "text": " Piping.  Flare stack (if there is no existing flare in proximity). Methane Emission Reduction Estimate The methane reductions achieved will depend on the combustion efficiency of the flare. For a typical production flare using a continuous ignition source with an independent external fuel supply, Partners can generally expect to reduce methane emissions from casinghead venting by more than 95 percent after implementing this technology.19 Economic Considerations Costs for routing casinghead gas to an existing flare stack likely would be negligible because the primary cost is for additional piping. The operating cost for supplying additional pilot or fuel gas to the flare, if necessary, might be slightly higher. This incremental cost should also be negligible, however, when compared to a Partner’s other costs. If a new flare stack and a continuous ignition source are installed, the cost could be approximately $21,000.20",
+      "bbox": [
+        72.02,
+        116.36,
+        542.62,
+        332.33
+      ]
+    }
+  ],
+  "footnotes": [
+    {
+      "doc_id": "DOC_62748E02",
+      "page": 1,
+      "text": "1 For reporting purposes as described in the CCAC Oil and Gas Methane Partnership Framework, Section 3.",
+      "bbox": [
+        72.02,
+        697.55,
+        462.81,
+        719.85
+      ]
+    },
+    {
+      "doc_id": "DOC_62748E02",
+      "page": 2,
+      "text": "2 “Flare” in this document refers to a vertical combustion device using an open or enclosed flame. 3 Partners should conduct measurements with appropriately calibrated instruments and per the instrument manufacturer instructions. Measurements should also be conducted in different operating conditions, to the extent that those can affect emissions levels. Appendix A to the Technical Guidance Documents includes guidance on instrument use. Partners seeking to generate Emission Factors for their operations should use direct measurement based on a statistically sound number of measurements and gas analyses to understand the content of methane and other valuable hydrocarbons. 4 Greenhouse Gas Reporting Program. Subpart W – Petroleum and Natural Gas Systems. Section 98.234: Monitoring and QA/QC requirements, 40 CFR 98.234(b). http://www.ecfr.gov/cgi-bin/textidx?SID=82b3acbd3d06d1ee2c38a34ba97f132b&mc=true&node=sp40.23.98.w&rgn=div6#se40.23.98_1234.",
+      "bbox": [
+        72.02,
+        608.49,
+        541.14,
+        719.85
+      ]
+    },
+    {
+      "doc_id": "DOC_62748E02",
+      "page": 4,
+      "text": "5 Natural Gas STAR Partner Update. Winter 2010. Technology Spotlight: Casinghead Gas Capture. https://www.epa.gov/sites/production/files/2016-06/documents/ngspartnerup_winter10.pdf . 6 Ibid.",
+      "bbox": [
+        72.02,
+        675.57,
+        428.01,
+        719.85
+      ]
+    },
+    {
+      "doc_id": "DOC_62748E02",
+      "page": 6,
+      "text": "15 EPA. PRO #701: Connect Casing to Vapor Recovery Unit. pgs. 1, 2. 2016. https://www.epa.gov/sites/production/files/201606/documents/connectcasingtovaporrecoveryunit.pdf.",
+      "bbox": [
+        72.02,
+        686.51,
+        528.47,
+        719.85
+      ]
+    },
+    {
+      "doc_id": "DOC_62748E02",
+      "page": 8,
+      "text": "19 EPA. 40 CFR Part 60, Subpart OOOO: New Source Performance Standards (NSPS). Background Technical Support Document (TSD). §60.5412, page 35897. June 2016. https://www.federalregister.gov/documents/2016/06/03/2016-11971/oil-andnatural-gas-sector-emission-standards-for-new-reconstructed-and-modified-sources 20 EPA PRO Fact Sheet 904: Install Flares, June 2016. https://www.epa.gov/sites/production/files/201606/documents/installflares.pdf",
+      "bbox": [
+        72.02,
+        653.61,
+        530.78,
+        719.85
+      ]
+    },
+    {
+      "doc_id": "DOC_62748E02",
+      "page": 9,
+      "text": "21 Global Methane Initiative, Natural Gas STAR International, Bucaramanga, Colombia, May, 2012: “Ecopetrol Eco-Efficiency, Methane Emission Reduction Opportunities,” presented by EPA 22 Natural Gas STAR Annual Implementation Workshop, Denver, Colorado, April 12, 2012: “Salem Unit Casinghead Gas Project,” presented by Citation Oil & Gas Corp. and Hy-Bon Engineering",
+      "bbox": [
+        72.02,
+        662.37,
+        539.06,
+        719.85
+      ]
+    },
+    {
+      "doc_id": "DOC_62748E02",
+      "page": 10,
+      "text": "23 Natural Gas STAR Annual Implementation Workshop, Denver, Colorado, April 12, 2012: “Salem Unit Casinghead Gas Project,” presented by Citation Oil & Gas Corp. and Hy-Bon Engineering",
+      "bbox": [
+        72.02,
+        685.43,
+        539.26,
+        719.85
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "DOC_62748E02_P002_TBL001",
+      "doc_id": "DOC_62748E02",
+      "page": 2,
+      "bbox": [
+        72.26,
+        103.34,
+        551.16,
+        364.85
+      ],
+      "page_height": 792.0,
+      "col_edges": [
+        72.3,
+        402.1,
+        551.2
+      ],
+      "caption": "Table 9.1: Configurations for Casinghead Gas Venting",
+      "footnotes": [
+        "A Expected emissions levels if mitigation option is in place and functioning properly (e.g., flare is not",
+        "extinguished, etc.)."
+      ],
+      "raw_rows": [
+        [
+          "Configuration",
+          "Mitigated or Unmitigated"
+        ],
+        [
+          "Casinghead gas is vented directly to the atmosphere, either\ncontinuously or periodically to relieve pressure build-up. Exhibit A",
+          "Unmitigated"
+        ],
+        [
+          "Casinghead gas is recovered by a wellhead compressor/vapor recovery\nunit (VRU) and routed to sales or for on-site use. Exhibit B",
+          "Mitigated (if confirmed to be\nfunctioning with lowA or no\nemissions)\n(OPTION A)"
+        ],
+        [
+          "Casinghead gas is routed to tanks with new or existing VRU systems\nand routed to sales or for on-site use.",
+          "Mitigated (if confirmed to be\nfunctioning with lowA or no\nemissions)\n(OPTION B)"
+        ],
+        [
+          "Casinghead gas is routed to a flare.2 Exhibit C",
+          "Mitigated (if confirmed to be\nfunctioning with lowA or no\nemissions)\n(OPTION C)"
+        ]
+      ],
+      "quality": {
+        "num_rows": 5,
+        "num_cols": 2,
+        "non_empty_cells": 10,
+        "occupancy": 1.0,
+        "status": "accepted",
+        "reason": "valid_grid"
+      }
+    },
+    {
+      "table_id": "DOC_62748E02_P006_TBL002",
+      "doc_id": "DOC_62748E02",
+      "page": 6,
+      "bbox": [
+        72.26,
+        197.42,
+        551.16,
+        316.85
+      ],
+      "page_height": 792.0,
+      "col_edges": [
+        72.3,
+        266.0,
+        418.7,
+        551.2
+      ],
+      "caption": "Table 9.2: Project Costs and Savings for Casinghead Vent Gas Recovery with a Compressor (Example Scenario)",
+      "footnotes": [
+        "A For a 30-HP electric rotary compressor able to deliver up to 200 Mscf (5.7 Mscm) of gas per day to a 100-psig (7 kg/cm2) sales",
+        "line.",
+        "B Assumed to be 1.5 times equipment cost.",
+        "C O&M = engine horsepower × operating factor × 8,760 hours/year × electricity cost."
+      ],
+      "raw_rows": [
+        [
+          "Project Component",
+          "Implementation Costs",
+          "Annual Costs"
+        ],
+        [
+          "Capital CostA",
+          "$12,500",
+          "–"
+        ],
+        [
+          "Installation CostsB",
+          "$18,750",
+          "–"
+        ],
+        [
+          "O&M Costs (Electricity)C",
+          "–",
+          "$7,350"
+        ],
+        [
+          "Gas SavingsD",
+          "–",
+          "-$104,800"
+        ],
+        [
+          "Total",
+          "$31,250",
+          "-$97,450"
+        ]
+      ],
+      "quality": {
+        "num_rows": 6,
+        "num_cols": 3,
+        "non_empty_cells": 18,
+        "occupancy": 1.0,
+        "status": "accepted",
+        "reason": "valid_grid"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "image_id": "DOC_62748E02_P009_FIG001",
+      "doc_id": "DOC_62748E02",
+      "page": 9,
+      "image_path": "data\\extracted\\figures\\DOC_62748E02\\DOC_62748E02_P009_FIG001.png",
+      "bbox": [
+        69.5,
+        127.09,
+        291.5,
+        297.59
+      ],
+      "width_px": 617,
+      "height_px": 474,
+      "caption": "Exhibit A – Manually Venting Casinghead Gas 21",
+      "ocr_text": null,
+      "description": null
+    },
+    {
+      "image_id": "DOC_62748E02_P009_FIG002",
+      "doc_id": "DOC_62748E02",
+      "page": 9,
+      "image_path": "data\\extracted\\figures\\DOC_62748E02\\DOC_62748E02_P009_FIG002.png",
+      "bbox": [
+        325.0,
+        127.09,
+        547.0,
+        297.59
+      ],
+      "width_px": 618,
+      "height_px": 474,
+      "caption": "Exhibit A – Manually Venting Casinghead Gas 21",
+      "ocr_text": null,
+      "description": null
+    },
+    {
+      "image_id": "DOC_62748E02_P009_FIG003",
+      "doc_id": "DOC_62748E02",
+      "page": 9,
+      "image_path": "data\\extracted\\figures\\DOC_62748E02\\DOC_62748E02_P009_FIG003.png",
+      "bbox": [
+        118.5,
+        359.27,
+        474.3,
+        535.07
+      ],
+      "width_px": 989,
+      "height_px": 490,
+      "caption": null,
+      "ocr_text": null,
+      "description": null
+    },
+    {
+      "image_id": "DOC_62748E02_P010_FIG004",
+      "doc_id": "DOC_62748E02",
+      "page": 10,
+      "image_path": "data\\extracted\\figures\\DOC_62748E02\\DOC_62748E02_P010_FIG004.png",
+      "bbox": [
+        149.0,
+        197.83,
+        465.5,
+        439.13
+      ],
+      "width_px": 881,
+      "height_px": 671,
+      "caption": "Exhibit B – Casinghead Gas Recovered by a Wellhead Compressor 22",
+      "ocr_text": null,
+      "description": null
+    }
+  ]
+}

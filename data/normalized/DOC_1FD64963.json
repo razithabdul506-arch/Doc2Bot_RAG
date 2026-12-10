@@ -1,0 +1,1695 @@
+{
+  "doc_id": "DOC_1FD64963",
+  "filename": "2017_OGMP-TGD2-Fugitives_CCAC.pdf",
+  "page_count": 19,
+  "text_blocks": [
+    {
+      "block_id": "DOC_1FD64963_P001_TXT0001",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "SG.17.1.2"
+    },
+    {
+      "block_id": "DOC_1FD64963_P001_TXT0002",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "TECHNICAL GUIDANCE DOCUMENT NUMBER 2:",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "TECHNICAL GUIDANCE DOCUMENT NUMBER 2:"
+    },
+    {
+      "block_id": "DOC_1FD64963_P001_TXT0003",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "FUGITIVE COMPONENT AND EQUIPMENT LEAKS",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "FUGITIVE COMPONENT AND EQUIPMENT LEAKS"
+    },
+    {
+      "block_id": "DOC_1FD64963_P001_TXT0004",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "FUGITIVE COMPONENT AND EQUIPMENT LEAKS",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Introduction This document provides technical guidance to Partners of the CCAC Oil and Gas Methane Partnership (OGMP). It is one in a series describing a core source of methane emissions from oil and natural gas production, gathering, and processing operations. This guidance document introduces suggested methodologies for identifying and repairing methane emissions from a unique source and describes established mitigation options that Partners should reference when determining if the source is “mitigated.”1 The OGMP recognizes that the equipment and emissions described in this document are found in all oil and gas operations, including onshore, offshore, and remote operations, and the way in which the emissions are detected and mitigated may vary across locations and operational environments. As such, operational conditions, as well as logistical, safety and cost considerations, must be evaluated on a case-by-case basis. The OGMP assumes that methane emission mitigation actions that require shutdowns of non-redundant equipment/processes (e.g., that would result in a stoppage of operations) would be carried out during regularly scheduled maintenance activities, unless the Partner deems the corrective action to be worthy of an early/additional shut-down."
+    },
+    {
+      "block_id": "DOC_1FD64963_P001_TXT0005",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "FUGITIVE COMPONENT AND EQUIPMENT LEAKS",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Description of Source Fugitive emissions arise from unintentional leaks from equipment used in oil and gas operations. Potential components or sources of leaks from this equipment include flanges, screw and compression fittings, stem packing in valves, pump seals, compressor components2, through-valve leaks in pressure relief devices that vent to the atmosphere, tank thief hatches, meters, and open-ended lines. For the purposes of this core source, emissions from equipment designed to vent as part of normal operations, such as gas-driven pneumatic controllers, are not considered leaks."
+    },
+    {
+      "block_id": "DOC_1FD64963_P001_TXT0006",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "FUGITIVE COMPONENT AND EQUIPMENT LEAKS",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Methane leaks are typically caused by poor construction, corrosion or wear of mechanical joints, seals, and rotating surfaces over time. Fugitive emissions can also occur from devices that are not operating properly such as intermittent pneumatic devices that are malfunctioning and continuously bleeding gas, or stuck dump valves on separators3. Common sources of leaks from process equipment/components are presented below in Table 2.1."
+    },
+    {
+      "block_id": "DOC_1FD64963_P002_TXT0007",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 2,
+      "page_end": 3,
+      "section": "FUGITIVE COMPONENT AND EQUIPMENT LEAKS",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Table 2.1: Sources of Equipment/Component Leaks4 are unintended and random, and therefore require dedicated study with specialized equipment to find and repair the associated emissions. Leaks should be repaired as soon as feasible (e.g., on the spot or during the next planned maintenance shutdown). Because leaks can reappear at any time, ’Partners’ operations/assets must undergo directed inspection and maintenance (DI&M) surveys to report operation/asset status annually as “mitigated”/“unmitigated.” An annual frequency, at minimum, is recommended; Partners should, however, define the right frequency for their specific assets according to a risk assessment."
+    },
+    {
+      "block_id": "DOC_1FD64963_P003_TXT0009",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 3,
+      "page_end": 3,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "Table 2.2: Configurations for Equipment/Component Leaks"
+    },
+    {
+      "block_id": "DOC_1FD64963_P003_TXT0010",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 3,
+      "page_end": 3,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "For reporting purpose, Partners can use these approaches:"
+    },
+    {
+      "block_id": "DOC_1FD64963_P003_TXT0011",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 3,
+      "page_end": 3,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• To report unmitigated emissions from potential sources not covered by an acceptable leak monitoring program (e.g. DI&M Program6), Partners may use recognized population emission factors (EFs)7. To report unmitigated emissions from a leak detection program, but not evaluated for economic repair, actual leaks may be calculated from recognized leaker EFs,8 or direct measurement of components that were found to be leaking assuming a leakage period of half the time since the last survey to the end of the reporting year, or a default leakage period of 12 months."
+    },
+    {
+      "block_id": "DOC_1FD64963_P003_TXT0012",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 3,
+      "page_end": 3,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• To report emission reductions, Partners may use results from their own repair records for components covered by the acceptable leak monitoring program. Partners should calculate the number of months between the times of the last leak survey when a component was found not leaking and the month of repair, or all months within the reporting year before a leak was repaired if not surveyed earlier in the current year, and multiply that number by the leak rate in order to calculate the reduction."
+    },
+    {
+      "block_id": "DOC_1FD64963_P004_TXT0013",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 4,
+      "page_end": 4,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Quantification Methodology While the primary objective of this mitigation practice is finding and fixing leaks, it is recommended that one or more of the following methodologies be used to quantify annual fugitive emissions in unmitigated facilities and estimate reductions that result from repairing unintentional leaks from oil and gas operations. Mitigated facilities will not be required to quantify leak repairs. In principle, leak screening followed by direct measurement of identified leaks can be considered the most accurate method for quantifying methane emissions for determination of cost-effectiveness of repair. Where a Directed Inspection & Maintenance (DI&M) program is in place, measurement can contribute to greater certainty on emissions levels and economic costs and benefits (i.e., value of gas saved in areas which have a gas market). As such, measurement is highly encouraged whenever necessary to establish the costeffectiveness of a leak repair where there is a market for gas. When direct measurement is not feasible, fugitive emissions can be estimated using “leaker emission factors”9 for detected leaking components. Individual Partners may choose an alternative quantification methodology if judged to be more accurate by the Partner; in this case, the Partner should document and explain the alternative methodology in the Annual Report."
+    },
+    {
+      "block_id": "DOC_1FD64963_P004_TXT0014",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 4,
+      "page_end": 4,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Partners can identify fugitive emissions through one or more leak screening techniques (listed below). Once leaks are identified, several emission measurement or estimation techniques exist to quantify methane emission rates. Partners should choose the most appropriate leak screening and measurement techniques according to the component or equipment being analyzed. Some techniques are more applicable to certain pieces of equipment/process components. For example, using soap solution is not feasible if the component being screened is too hot or too cold, has too large an opening (e.g., openended vent pipe), or is physically inaccessible, in which case an optical gas imaging camera or laser leak detector may be more appropriate. Measurements provide a flow rate for whole gas or methane depending on the device used. If applicable, Partners should then convert the flow rate to methane emissions using the methane content of the gas and then extrapolate it over the estimated duration of the leak. An annual volume of methane emissions is calculated by multiplying the estimated or measured methane emissions flow rate by half the operating hours of a piece of equipment between the last leak survey that found the component not leaking and the time when a leak is found and repaired. Operators can use a default factor of 12 months for estimating leak quantity."
+    },
+    {
+      "block_id": "DOC_1FD64963_P004_TXT0015",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 4,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• Leak Screening Techniques: Assets/facilities should be screened for leaks and vented emissions using one or more of the techniques listed below and described in Appendix A to the Technical Guidance Documents. Screening should include all components and equipment at the facility. Equipment surveyed should include, but not be limited to, facility piping, valves, connectors, flanges, compressor components, open-ended lines, as well as equipment such as pneumatic gas supply tubing to controllers and pneumatic pumps, compressor and pump seals, and tank thief hatches, keeping in mind any technical limitations associated with any given approach."
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0017",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "o Optical gas Imaging, such as an infrared (IR) leak imaging camera (designed to visually identify"
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0018",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "hydrocarbon emissions). o Remote Methane Leak Detector (handheld device which uses tunable diode laser absorption"
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0019",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "spectroscopy for detection of methane). o Soap bubble screening. o Leak sensors such as a Flame Ionization Detector (FID), an Organic Vapor Analyzer (OVA) or a"
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0020",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Toxic Vapor Analyzer (TVA) equipped with both Photo Ionization Detector (PID) and FID o Acoustic Leak Detection."
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0021",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "For more details regarding each leak screening technique, including applicability and limitations, please reference Appendix A - Emission detection and quantification equipment."
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0022",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• Direct Measurement Techniques, Exhibit D:10 Following is a list of available measurement technologies that may be used to inform a decision on the economics of a repair. The appropriate measurement technique for a particular component/piece of equipment at a facility will depend on its operating conditions and any physical barriers to measurement access with certain instruments. More than one technique might be feasible for measuring emissions from any particular source. For more details regarding each leak measurement technique, including applicability and measurement methods, please reference Appendix A."
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0023",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "o Calibrated vent bag. o High-volume sampler. o Vane anemometer. o Hotwire anemometer. o Turbine meter. o Acoustic leak detector and associated correlation equation."
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0024",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "When direct measurement is not feasible for safety, technical, or economic reasons, Partners can estimate fugitive emissions using relevant emission factors. Tables 2.3 to 2.8 at the end of this document provide standard emission factors for leaking/non-leaking equipment, and gas properties derived from internationally recognized data sets."
+    },
+    {
+      "block_id": "DOC_1FD64963_P005_TXT0025",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 5,
+      "page_end": 5,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Mitigation Option – Periodic directed inspection and maintenance surveys in which specialized equipment is used to detect and repair leaks."
+    },
+    {
+      "block_id": "DOC_1FD64963_P006_TXT0026",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 6,
+      "page_end": 6,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "A Directed Inspection & Maintenance (DI&M) program11 that mitigates fugitive emissions includes the following elements:"
+    },
+    {
+      "block_id": "DOC_1FD64963_P006_TXT0027",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 6,
+      "page_end": 6,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• Baseline Fugitive Component and Equipment Leak Survey: A Directed Inspection & Maintenance (DI&M) program typically begins with a baseline survey to identify leaks. Direct inspection involves a screening of equipment components to identify leaking components. Leaking components are identified with emissions detection equipment listed in Appendix A or equivalent. The inspection identifies individually those components that are found to be leaking methane-containing gas. Each leaking component that can be repaired on the spot should be repaired taking into account feasibility considerations such as volume of leak, safety implications, cost-effectiveness, and complexity of repair (e.g., ability to repair immediately with simple maintenance or need for shut down to repair). In order to claim mitigation for this source type, all components found to be leaking are repaired within 12 months of identification, unless repair within this time span is determined to not be cost-effective. If a partner chooses to report emission reductions from fugitive equipment and process leaks in the OGMP Annual Report, the date of repair, type of component and quantity (measured or estimated) of the methane emission reduction are documented. Fugitive emission reduction credits are taken in the year that the actual repair is done."
+    },
+    {
+      "block_id": "DOC_1FD64963_P006_TXT0028",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 6,
+      "page_end": 6,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• Annual Fugitive Component and Equipment Leak Survey: For each year following the Baseline Fugitive Component and Equipment Leak Survey a modified, direct inspection is conducted. Leaking components are identified with emissions detection equipment listed in Appendix A or equivalent. This survey typically focuses on components and equipment in methane-containing gas service that were found to be leak-prone in the Baseline Fugitive Component and Equipment Leak Survey or subsequent leak surveys. This survey identifies individually leaking components within the boundary of the participating facility. Leak repairs are made on the spot when feasible, and within 12 months of the leak identification when economic. If the partner chooses to report fugitive emission reductions in their OGMP Annual Report, leak survey findings are recorded including the dates, component types and the quantity of methane emission reductions, measured or estimated."
+    },
+    {
+      "block_id": "DOC_1FD64963_P006_TXT0029",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 6,
+      "page_end": 7,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Operational Considerations As leaks are located during the baseline or subsequent surveys, Partners should estimate or measure leak rates for emissions reductions following repairs and when repair economics are uncertain. Direct measurement is done when safe and feasible, using any one of several measurement techniques described in this document or Appendix A. Detection and quantification (ideally by direct measurement equipment as outlined in the previous section and detailed in Appendix A - Emission detection and quantification equipment) is fundamental in a DI&M program. For reference, experience shows that a majority of fugitive emissions from upstream facilities derive from valves, connectors, flanges and compressor seals.12 Other emissions occur primarily from open-ended lines, crankcase vents, pressure relief devices that vent to the atmosphere, pump seals, and scrubber/vessel dump valves passing gas with liquid to separators or tanks. Experience indicates that the majority of emissions from leaking equipment and process components typically come from a relatively small percentage of leaking components."
+    },
+    {
+      "block_id": "DOC_1FD64963_P007_TXT0031",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 7,
+      "page_end": 7,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "As leaks are identified and quantified, Partners should record the baseline leak data so that future surveys can focus on the most significant leaking components. If the leak cannot be immediately repaired, Partners should tag leaks for tracking purposes and document the results of the DI&M survey. The information that Partners might choose to collect includes the following:"
+    },
+    {
+      "block_id": "DOC_1FD64963_P007_TXT0032",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 7,
+      "page_end": 7,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• An identifier for each leaking component. • The component type (e.g., blowdown open-ended line). • The measured or estimated leak rate. • The survey date. • The estimated annual gas loss. • The estimated repair cost. This information will help Partners direct subsequent emissions surveys, prioritize future repairs, and track the methane savings and cost-effectiveness of the DI&M program."
+    },
+    {
+      "block_id": "DOC_1FD64963_P007_TXT0033",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 7,
+      "page_end": 7,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "The final step in a DI&M plan is to develop a survey schedule using the results of the baseline survey to guide future inspection and maintenance protocol. Partners should develop a survey schedule that achieves maximum methane savings yet also suits the unique characteristics and operations of their facilities. For example, Partners can base DI&M surveys on the anticipated life of repairs during the previous survey or on the frequency of follow-up surveys on company maintenance cycles or the availability of resources. Given the flexibility of a DI&M program, if subsequent surveys show numerous large or recurring leaks, Partners can increase the frequency of DI&M follow-up surveys. These follow-up surveys can focus on previously repaired components or on the classes of operations/assets characterized as most likely to leak."
+    },
+    {
+      "block_id": "DOC_1FD64963_P007_TXT0034",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 7,
+      "page_end": 7,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "An effective DI&M plan should include the following elements:13"
+    },
+    {
+      "block_id": "DOC_1FD64963_P007_TXT0035",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 7,
+      "page_end": 7,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• A comprehensive plan to screen for leaking components."
+    },
+    {
+      "block_id": "DOC_1FD64963_P008_TXT0036",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 8,
+      "page_end": 8,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• Leak screening and measurement tools and procedures for collecting, recording, and accessing DI&M data. • A schedule for leak screening and measurement. • Best practice guidelines for repair, including incorporation into planned maintenance and documentation/confirmation of repairs. • Results and analyses of previous inspection and maintenance efforts that will direct the next DI&M survey. Partners may choose to outsource leak detection and measurement or develop an internal team or teams to conduct the surveys. Although the latter may initially cost more up front (e.g., to acquire the necessary leak detection and measurement equipment), Partners can achieve greater efficiencies using the equipment over numerous facilities. In addition, internalizing the effort and communicating lessons learned from having the same team survey facilities of different types and regions also promotes efficiencies. Some operations might be found to have very few leaks, in which case internal technology transfer between assets/facilities can facilitate better leak performance in other operations."
+    },
+    {
+      "block_id": "DOC_1FD64963_P008_TXT0037",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 8,
+      "page_end": 8,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Methane Emission Reduction Estimate The potential methane emission reduction from implementing DI&M programs will vary depending on the size, age, equipment, and operating characteristics of the facility. Studies referenced below indicate that a DI&M program can profitably repair 78 to 92 percent of equipment leaks, with a 6 to 12 month payback."
+    },
+    {
+      "block_id": "DOC_1FD64963_P008_TXT0038",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 8,
+      "page_end": 8,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "For more information, see:"
+    },
+    {
+      "block_id": "DOC_1FD64963_P008_TXT0039",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 8,
+      "page_end": 9,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• Natural Gas STAR technical Document “Conduct Directed Inspection and Maintenance at Remote Sites” https://www.epa.gov/sites/production/files/2016-06/documents/ conductdimatremotefacilities.pdf. • Natural Gas STAR technical Document “Test and Repair Safety Valves” https://www.epa.gov/sites/production/files/2016-06/documents/ testandrepairpressuresafety valves.pdf . • Natural Gas STAR technical Document “Directed Inspection and Maintenance at Compressor Stations” https://www.epa.gov/sites/production/files/2016-06/documents/ll_dimcompstat.pdf. • Natural Gas STAR technical Document “Directed Inspection and Maintenance at Gas Processing Plants and Booster Stations” https://www.epa.gov/sites/production/files/2016-06/documents/ ll_dimgasproc.pdf. Economic Considerations The cost of performing DI&M screening/measurement depends on several factors, including the team performing the survey (internal or hired contractor), size/type of facility being screened, and equipment used. For an internal team, an estimated capital cost for leak screening and measurement equipment is approximately $105,000, based on an estimated cost of $85,000 for FLIR Model GF320 infrared camera14 and $17,500 plus $1,200 for a calibration kit for a high-volume sampler.15 Studies have shown that a small gas processing facility can contain approximately 14,200 components while a large processing facility might contain approximately 56,400 components.16A model onshore wellsite had 468 components. Labor costs for DI&M screening/quantification will vary according to the number of components to be screened within a given facility. As an example, at a labor rate of $30.46/hour,17 assuming two days of a two-man team for a small gas processing plant, four days for a large gas processing plant, using an IR camera and a high-volume sampler,18 the estimated cost range for facility screening and measurement labor is $1,200 (small processing plant) to $2,400 (large processing plant). These costs may apply to an offshore platform, where there is an equivalent concentration of many fugitive components. For wellsites, the leak survey and repair would have to be incorporated into normal operational rounds to make this practice costeffective. Note that the referenced EPA Natural Gas STAR Program documents have a method to update costs to current costs."
+    },
+    {
+      "block_id": "DOC_1FD64963_P009_TXT0041",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 9,
+      "page_end": 9,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "As previously mentioned, the initial investment costs for leak detection and measurement equipment might be greater than outsourcing the work. Considering that the purchased equipment and training can be applied to future surveys, however, this initial investment can pay for itself through gas savings from found and fixed leaks. In addition, developing a plan for sharing the equipment and training across several facilities will help Partners further amortize the initial investment cost. The economics for an initial investment in detection and measurement equipment depend on how many facilities are going to be inspected each year."
+    },
+    {
+      "block_id": "DOC_1FD64963_P009_TXT0042",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 9,
+      "page_end": 9,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Should a Partner decide to rent leak detection and measurement equipment, an example payback scenario could assume a daily rental cost of $1,000 for an optical leak imaging camera and $400 for a highvolume sampler. In this case, with labor costs of $1,200 to $2,400 (per the example above) and a pipeline gas value of $3/MMBtu, natural gas savings of 900 to 1,700 thousand standard cubic feet (Mscf) (25,000 to 50,000 standard cubic meters (scm)) would pay back the small and large plant gas processing plant survey costs, assuming costs to fix the leak are treated as normal maintenance costs. These gas savings"
+    },
+    {
+      "block_id": "DOC_1FD64963_P009_TXT0043",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 9,
+      "page_end": 9,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "14 EPA. “Oil and Natural Gas Sector: Standards of Performance for Crude Oil and Natural Gas Production, Transmission, and Distribution.” Background Technical Support Document for Proposed Standards."
+    },
+    {
+      "block_id": "DOC_1FD64963_P010_TXT0044",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 10,
+      "page_end": 10,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "are equivalent to a year’s operation assuming 100 to 200 standard cubic feet per hour (scf/hour) (3 to 6 scm/hour) of leak reductions."
+    },
+    {
+      "block_id": "DOC_1FD64963_P010_TXT0045",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 10,
+      "page_end": 10,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Alternatively, Partners can hire outside consultants to conduct a baseline screening and measurement survey. Using a general costing rule of thumb of $1/component,19 the cost range for a baseline survey would be $14,000 (small facility) to $55,000 (large facility). Experience has shown that follow-up surveys in an ongoing DI&M program cost 25 to 40 percent less than the initial survey because subsequent surveys focus on the components found most likely to leak. For some equipment components, leak screening and measurement can be performed most efficiently during a regularly scheduled DI&M survey program. For other components, Partners can incorporate simple and rapid leak screening into ongoing operation and maintenance procedures."
+    },
+    {
+      "block_id": "DOC_1FD64963_P010_TXT0046",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 10,
+      "page_end": 10,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Emission Factors Table 2.3 provides methane emissions “leaker” factors20 for equipment found to be leaking in the natural gas production, gathering and boosting, and processing sectors. Note that leaker emission factors help estimate emissions from sources that have been identified to be leaking and therefore are applied only to those components that have been found to be emitting gas."
+    },
+    {
+      "block_id": "DOC_1FD64963_P010_TXT0047",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 10,
+      "page_end": 10,
+      "section": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Upstream oil and gas facilities that have already implemented a formal DI&M program can also use emission factors provided in Table 2.4:21"
+    },
+    {
+      "block_id": "DOC_1FD64963_P010_TXT0048",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 10,
+      "page_end": 10,
+      "section": "Table 2.3: Onshore Operations Methane Emission Factors",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "Table 2.3: Onshore Operations Methane Emission Factors"
+    },
+    {
+      "block_id": "DOC_1FD64963_P011_TXT0049",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 11,
+      "page_end": 11,
+      "section": "Table 2.4: Emission Factors for Fugitive Emissions After the Implementation of a Formal DI&M",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "Table 2.4: Emission Factors for Fugitive Emissions After the Implementation of a Formal DI&M"
+    },
+    {
+      "block_id": "DOC_1FD64963_P011_TXT0050",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 11,
+      "page_end": 11,
+      "section": "Program",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "Program"
+    },
+    {
+      "block_id": "DOC_1FD64963_P012_TXT0051",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 12,
+      "page_end": 12,
+      "section": "Program",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "b THC = total hydrocarbons If leakages are detected by using EPA Method 2122, it is possible for Partners to estimate the total organic carbon (TOC) emissions using the correlation equations and the emission factors provided in Table 2.5. TOC emissions must be converted to methane emissions using the percentage of methane in the stream composition (if unknown, Partners can refer the GRI\\EPA average methane composition reported in Table 2.6)."
+    },
+    {
+      "block_id": "DOC_1FD64963_P012_TXT0052",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 12,
+      "page_end": 12,
+      "section": "Program",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Table 2.5: Correlation Equations and Peggeda Emission Factors for TOC"
+    },
+    {
+      "block_id": "DOC_1FD64963_P013_TXT0053",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 13,
+      "page_end": 13,
+      "section": "Program",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Partners must use the equation for all the equipment with a screening value (SV) between zero and the instrumental over range. Pegged values are used for the “over range” equipment (according to the maximum detectable value, 10,000 or 100,000 ppm). Partners must use default zero emission rates for no leakers."
+    },
+    {
+      "block_id": "DOC_1FD64963_P013_TXT0054",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 13,
+      "page_end": 13,
+      "section": "Program",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Table 2.6: Default GRI\\EPA Methane Composition23"
+    },
+    {
+      "block_id": "DOC_1FD64963_P013_TXT0055",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 13,
+      "page_end": 13,
+      "section": "Table 2.7: Alternative Leak/No-Leak Emission Factors for OGI technologies",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "Table 2.7: Alternative Leak/No-Leak Emission Factors for OGI technologies"
+    },
+    {
+      "block_id": "DOC_1FD64963_P014_TXT0056",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 14,
+      "page_end": 14,
+      "section": "Table 2.7: Alternative Leak/No-Leak Emission Factors for OGI technologies",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Emission factors are provided for both leak and no-leak equipment and for several leak definitions of the instrument used (if no information are available, Partners should use the higher leak definition – 60 g/h). Partners must convert TOC emissions to methane by using the percentage of methane in the stream composition or by referring to default value reported in Table 2.6."
+    },
+    {
+      "block_id": "DOC_1FD64963_P014_TXT0057",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 14,
+      "page_end": 14,
+      "section": "Table 2.7: Alternative Leak/No-Leak Emission Factors for OGI technologies",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Partners must convert methane emissions calculated in mass to a volume (scm or scf) applying the density of the gas (if known) or using a default standard conversion factors (see Table 2.8)."
+    },
+    {
+      "block_id": "DOC_1FD64963_P014_TXT0058",
+      "doc_id": "DOC_1FD64963",
+      "page_start": 14,
+      "page_end": 14,
+      "section": "Table 2.8: Default Density Values for Crude Oil and Natural Gas",
+      "is_heading": true,
+      "content_type": "text",
+      "text": "Table 2.8: Default Density Values for Crude Oil and Natural Gas"
+    }
+  ],
+  "footnotes": [
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 1,
+      "text": "1 For reporting purposes as described in the CCAC Oil and Gas Methane Partnership Framework, Section 3. 2 Leaks from compressor seals fall under the compressor-related source described in TGD 3 Centrifugal Compressors with Wet (Oil) Seals and TGD 4 Reciprocating Compressors. 3 See TGD 1, Natural Gas Driven Pneumatic Controllers and Pumps",
+      "bbox": [
+        72.02,
+        676.42,
+        532.86,
+        720.34
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 2,
+      "text": "4 EPA, Leak Detection and Repair: A Best Practices Guide, page 4. February 2014.. https://www.epa.gov/sites/production/files/2014-02/documents/ldarguide.pdf 5 Other compressor emissions can result from seal oil de-gassing of wet seal centrifugal compressors or reciprocating compressor rod packing leakage (1) around packing case through nose gasket, (2) between the packing cups, (3) around the packing rings, and (4) between the packing rings and shaft. Please see separate TGD 3 Centrifugal Compressors with Wet (Oil) Seals and TGD 4 Reciprocating Compressors for more details on these emissions sources.",
+      "bbox": [
+        72.02,
+        655.72,
+        531.21,
+        720.34
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 3,
+      "text": "6 https://www.epa.gov/sites/production/files/2016-06/documents/ll_dimgasproc.pdf",
+      "bbox": [
+        72.02,
+        651.34,
+        388.26,
+        675.82
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 3,
+      "text": "7 Population Emission Factors for Onshore Petroleum and Natural Gas Production Facilities and Onshore Petroleum and Natural Gas Gathering and Boosting Facilities. http://www.ecfr.gov/cgi-bin/textidx?SID=97687ab553b499b28a3bdd9bd26942f9&mc=true&node=ap40.23.98_1238.1&rgn=div9 8 Ibid.",
+      "bbox": [
+        72.02,
+        677.68,
+        539.66,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 4,
+      "text": "9 Default Whole Gas Leaker Emission Factors for Onshore Petroleum and Natural Gas Production Facilities and Onshore Petroleum and Natural Gas Gathering and Boosting Facilities. http://www.ecfr.gov/cgi-bin/textidx?SID=97687ab553b499b28a3bdd9bd26942f9&mc=true&node=ap40.23.98 _1238.5&rgn=div9",
+      "bbox": [
+        72.02,
+        673.3,
+        509.79,
+        720.34
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 5,
+      "text": "10 Greenhouse Gas Reporting Program, Subpart W – Petroleum and Natural Gas Systems, Section 98.233 Calculating GHG Emissions, 40 CFR 98.233(q). http://www.ecfr.gov/cgi-bin/retrieveECFR?gp=&SID=0205ead4170303569861d96d59fa596a&mc= true&n=pt40.23.98&r=PART&ty=HTML#se40.23.98_1233.",
+      "bbox": [
+        72.02,
+        688.6,
+        540.69,
+        720.34
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 6,
+      "text": "11 In some countries, for regulatory compliance, operators are required to implement a LDAR (Leak Detection and Repair) Program. DI&M and LDAR are significantly different while the objective is the same: reduction of fugitive emissions. The DI&M practice is based on cost-effective methane emission reduction, whereas LDAR defines leaks that must be repaired, even when not economical. LDAR regulations are very prescriptive and inflexible, with considerable records-keeping and retention, and potential penalties for non-compliance. DI&M is strictly voluntary best practice of methane fugitive emissions reduction.",
+      "bbox": [
+        72.02,
+        666.64,
+        542.14,
+        720.34
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 7,
+      "text": "12 EPA. Lessons Learned: Directed Inspection and Maintenance at Gas Processing Plants and Booster Stations. https://www.epa.gov/sites/production/files/2016-06/documents/ll_dimgasproc.pdf. 13 EPA. Lessons Learned: “Directed Inspection and Maintenance at Gas Processing Plants and Booster Stations.” Costs updated to 2013 dollar equivalent using Nelson Farrar CE cost indices. https://www.epa.gov/sites/production/files/201606/documents/ll_dimgasproc.pdf.",
+      "bbox": [
+        72.02,
+        665.38,
+        534.31,
+        720.34
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 9,
+      "text": "15 For more information concerning detection and measurement equipment, please reference Appendix A: Leak Detection and Quantification Equipment. 16 EPA. Lessons Learned: Directed Inspection and Maintenance at Gas Processing Plants and Booster Stations. https://www.epa.gov/sites/production/files/2016-06/documents/ll_dimgasproc.pdf. 17 EPA. “Oil and Natural Gas Sector: Standards of Performance for Crude Oil and Natural Gas Production, Transmission, and Distribution.” Background Technical Support Document for Proposed Standards. Section 8.4.3. Page 8-31. https://nepis.epa.gov/Exe/tiff2png.cgi/P100CHY5.PNG?-r+75+g+7+D%3A%5CZYFILES%5CINDEX%20DATA%5C11THRU15%5CTIFF%5C00000001%5CP100CHY5.TIFMaximumDocuments=1&Fuz zyDegree=0&ImageQuality=r75g8/r75g8/x150y150g16/i425&Display=hpfr&DefSeekPage=x&SearchBack=ZyActionL&Back=ZyAc tionS&BackDesc=Results%20page&MaximumPages=1&ZyEntry=174&slide. 18 EPA. Lessons Learned: Directed Inspection and Maintenance at Gas Processing Plants and Booster Stations. https://www.epa.gov/sites/production/files/2016-06/documents/ll_dimgasproc.pdf.",
+      "bbox": [
+        72.02,
+        588.43,
+        539.46,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 10,
+      "text": "19 Cost estimate for processing plant using infrared camera and high-volume sampler as primary tools. EPA Methane to Markets Partnership Expo. Rules of Thumb and Best Practices for Conducting Directed Inspection and Maintenance. 2010. https://www.globalmethane.org/expo-docs/india10/postexpo/oil_robinson_2.pdf 20 EPA. Greenhouse Gas Reporting Rule. Title 40, Part 98 Subpart W-Petroleum and Natural Gas Systems. February 6, 2017. Tables W-1E and W-2. http://www.ecfr.gov/cgi-bin/textidx?SID=777564a9f8d1264edbfc1c55a7a989ba&mc=true&node=sp40.23.98.w&rgn=div6.",
+      "bbox": [
+        72.02,
+        627.58,
+        540.99,
+        697.78
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 10,
+      "text": "21 Extract from Table 10 in “Update of Fugitive Equipment Leak Emission Factors” document (CAPP, 2014). http://www.capp.ca/publications-and-statistics/publications/238773.",
+      "bbox": [
+        72.02,
+        698.38,
+        461.68,
+        720.34
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 12,
+      "text": "22 https://www.epa.gov/emc/method-21-volatile-organic-compound-leaks",
+      "bbox": [
+        72.02,
+        695.26,
+        407.45,
+        719.74
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 13,
+      "text": "23 American Petroleum Institute. Compendium of Greenhouse Gas Emissions Estimation Methodologies for the Oil and Natural Gas Industry. August 2009. Table E-4 page E-6. 24 Epperson D., Siegell J., Ritter K. Derivation of new emission factors for quantification of mass emissions when using optical gas imaging for detecting leaks. Lev-On M1. J Air Waste Manag Assoc. 2007 Sep. 57(9):1061-70. http://www.tandfonline.com/doi/pdf/10.3155/1047-3289.57.9.1061.",
+      "bbox": [
+        72.02,
+        666.64,
+        541.87,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 18,
+      "text": "35 Turkmenistan Symposium on Gas Systems Management - Methane Mitigation, Ashgabat, Turkmenistan, April 26, 2010: “Methane Leak Detection and Measurement Technologies,” presented by Heath Consultants Inc. 36 CCAC Oil and Gas Methane Partnership: webinar March 12, 2015: “Hydrocarbon Liquid Storage Tanks and Casinghead Gas Venting,” presentation by UNEP",
+      "bbox": [
+        72.02,
+        648.94,
+        541.7,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_1FD64963",
+      "page": 19,
+      "text": "37 Natural Gas STAR Annual Implementation Workshop, San Antonio, Texas, November, 2008: “Chevron’s experience with Directed Inspection & Maintenance (DI&M) to minimize Methane Releases from Offshore Platforms,” presented by Chevron GOM",
+      "bbox": [
+        72.02,
+        684.34,
+        542.13,
+        719.83
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "DOC_1FD64963_P002_TBL001",
+      "source_table_ids": [
+        "DOC_1FD64963_P002_TBL001"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        2
+      ],
+      "caption": "Table 2.1: Sources of Equipment/Component Leaks4",
+      "footnotes": [],
+      "is_template": false,
+      "headers": [
+        "Process Equipment/Component, Exhibit A",
+        "Common Source/Reason for Leak(s)"
+      ],
+      "records": [
+        {
+          "Process Equipment/Component, Exhibit A": "Pumps",
+          "Common Source/Reason for Leak(s)": "Typically occur at the drive shaft seal."
+        },
+        {
+          "Process Equipment/Component, Exhibit A": "Valves",
+          "Common Source/Reason for Leak(s)": "Commonly occur at the stem seal of the valve and are commonly caused by a deterioration of the valve stem packing, grease packing, or rubber O-ring."
+        },
+        {
+          "Process Equipment/Component, Exhibit A": "Connectors/Flanges",
+          "Common Source/Reason for Leak(s)": "Usually caused from gasket failure and improperly torqued bolts on flanges."
+        },
+        {
+          "Process Equipment/Component, Exhibit A": "Sampling Connections",
+          "Common Source/Reason for Leak(s)": "Typically a through-valve leak at the outlet of the sampling valve caused by fouling, corrosion, or over- torqueing."
+        },
+        {
+          "Process Equipment/Component, Exhibit A": "Compressors",
+          "Common Source/Reason for Leak(s)": "All compressors, centrifugal and reciprocating, periodically develop leaks around gaskets, flanges, valves, and connectors as the unit commonly experiences vibrations and temperature/pressure fluctuations.5"
+        },
+        {
+          "Process Equipment/Component, Exhibit A": "Pressure Relief Devices that vent to the atmosphere",
+          "Common Source/Reason for Leak(s)": "Usually occur if the valve plug is not seated properly, is operating too close to the set point, or if the seal is worn, damaged, or fouled with process debris. Leaks from rupture disks can occur around the disk gasket if the gasket is not properly installed."
+        },
+        {
+          "Process Equipment/Component, Exhibit A": "Open-Ended Lines",
+          "Common Source/Reason for Leak(s)": "Occur from through-valve leakage of a shut-off valve that vents or drains process equipment through a line open to the atmosphere. It is often caused by the valve not being closed tightly or debris fouling the valve seat."
+        },
+        {
+          "Process Equipment/Component, Exhibit A": "Scrubber Dump Valves",
+          "Common Source/Reason for Leak(s)": "Gas/liquid separator and compressor scrubber dump valve emissions result from gas that is leaking through a dump valve that is not tightly closed, and might manifest themselves from vents or atmospheric pressure relief devices on the tank roof."
+        }
+      ],
+      "markdown": "| Process Equipment/Component, Exhibit A | Common Source/Reason for Leak(s) |\n| --- | --- |\n| Pumps | Typically occur at the drive shaft seal. |\n| Valves | Commonly occur at the stem seal of the valve and are commonly caused by a deterioration of the valve stem packing, grease packing, or rubber O-ring. |\n| Connectors/Flanges | Usually caused from gasket failure and improperly torqued bolts on flanges. |\n| Sampling Connections | Typically a through-valve leak at the outlet of the sampling valve caused by fouling, corrosion, or over- torqueing. |\n| Compressors | All compressors, centrifugal and reciprocating, periodically develop leaks around gaskets, flanges, valves, and connectors as the unit commonly experiences vibrations and temperature/pressure fluctuations.5 |\n| Pressure Relief Devices that vent to the atmosphere | Usually occur if the valve plug is not seated properly, is operating too close to the set point, or if the seal is worn, damaged, or fouled with process debris. Leaks from rupture disks can occur around the disk gasket if the gasket is not properly installed. |\n| Open-Ended Lines | Occur from through-valve leakage of a shut-off valve that vents or drains process equipment through a line open to the atmosphere. It is often caused by the valve not being closed tightly or debris fouling the valve seat. |\n| Scrubber Dump Valves | Gas/liquid separator and compressor scrubber dump valve emissions result from gas that is leaking through a dump valve that is not tightly closed, and might manifest themselves from vents or atmospheric pressure relief devices on the tank roof. |",
+      "qa_flags": []
+    },
+    {
+      "table_id": "DOC_1FD64963_P003_TBL002",
+      "source_table_ids": [
+        "DOC_1FD64963_P003_TBL002"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        3
+      ],
+      "caption": "Table 2.2: Configurations for Equipment/Component Leaks",
+      "footnotes": [],
+      "is_template": false,
+      "headers": [
+        "Configuration",
+        "Mitigated or Unmitigated"
+      ],
+      "records": [
+        {
+          "Configuration": "Asset has not implemented a DI&M program",
+          "Mitigated or Unmitigated": "Unmitigated"
+        },
+        {
+          "Configuration": "Asset has implemented a DI&M program, and:",
+          "Mitigated or Unmitigated": "Unmitigated"
+        },
+        {
+          "Configuration": "Components found to be leaking are repaired within 12 months of identification, unless repair within this time span is determined to not be cost-effective, e.g. in cases where repair requires a shutdown. Exhibits B and C",
+          "Mitigated or Unmitigated": "Mitigated"
+        },
+        {
+          "Configuration": "The repair of components found to be leaking is not in accordance with the principles described above.",
+          "Mitigated or Unmitigated": "Unmitigated"
+        }
+      ],
+      "markdown": "| Configuration | Mitigated or Unmitigated |\n| --- | --- |\n| Asset has not implemented a DI&M program | Unmitigated |\n| Asset has implemented a DI&M program, and: | Unmitigated |\n| Components found to be leaking are repaired within 12 months of identification, unless repair within this time span is determined to not be cost-effective, e.g. in cases where repair requires a shutdown. Exhibits B and C | Mitigated |\n| The repair of components found to be leaking is not in accordance with the principles described above. | Unmitigated |",
+      "qa_flags": []
+    },
+    {
+      "table_id": "DOC_1FD64963_P010_TBL003",
+      "source_table_ids": [
+        "DOC_1FD64963_P010_TBL003",
+        "DOC_1FD64963_P011_TBL004"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        10,
+        11
+      ],
+      "caption": "Table 2.3: Onshore Operations Methane Emission Factors",
+      "footnotes": [],
+      "is_template": false,
+      "headers": [
+        "Service",
+        "Component",
+        "Leaker Emission Factor (scf/hour/component)",
+        "Leaker Emission Factor (scm/hour/component)"
+      ],
+      "records": [
+        {
+          "Service": "All Components – Gas Service",
+          "Component": "Valve",
+          "Leaker Emission Factor (scf/hour/component)": "4.9",
+          "Leaker Emission Factor (scm/hour/component)": "0.14"
+        },
+        {
+          "Service": "All Components – Gas Service",
+          "Component": "Flange",
+          "Leaker Emission Factor (scf/hour/component)": "4.1",
+          "Leaker Emission Factor (scm/hour/component)": "0.12"
+        },
+        {
+          "Service": "All Components – Gas Service",
+          "Component": "Connector(other)",
+          "Leaker Emission Factor (scf/hour/component)": "1.3",
+          "Leaker Emission Factor (scm/hour/component)": "0.037"
+        },
+        {
+          "Service": "All Components – Gas Service",
+          "Component": "Open-Ended Line",
+          "Leaker Emission Factor (scf/hour/component)": "2.8",
+          "Leaker Emission Factor (scm/hour/component)": "0.079"
+        },
+        {
+          "Service": "All Components – Gas Service",
+          "Component": "Pressure Relief Valve",
+          "Leaker Emission Factor (scf/hour/component)": "4.5",
+          "Leaker Emission Factor (scm/hour/component)": "0.13"
+        },
+        {
+          "Service": "All Components – Gas Service",
+          "Component": "Pump Seal",
+          "Leaker Emission Factor (scf/hour/component)": "3.7",
+          "Leaker Emission Factor (scm/hour/component)": "0.10"
+        },
+        {
+          "Service": "All Components – Gas Service",
+          "Component": "Other",
+          "Leaker Emission Factor (scf/hour/component)": "4.5",
+          "Leaker Emission Factor (scm/hour/component)": "0.13"
+        },
+        {
+          "Service": "All Components – Light Crude Service",
+          "Component": "Valve",
+          "Leaker Emission Factor (scf/hour/component)": "3.2",
+          "Leaker Emission Factor (scm/hour/component)": "0.091"
+        },
+        {
+          "Service": "All Components – Light Crude Service",
+          "Component": "Flange",
+          "Leaker Emission Factor (scf/hour/component)": "2.7",
+          "Leaker Emission Factor (scm/hour/component)": "0.076"
+        },
+        {
+          "Service": "All Components – Light Crude Service",
+          "Component": "Connector(other)",
+          "Leaker Emission Factor (scf/hour/component)": "1.0",
+          "Leaker Emission Factor (scm/hour/component)": "0.028"
+        },
+        {
+          "Service": "All Components – Light Crude Service",
+          "Component": "Open-Ended Line",
+          "Leaker Emission Factor (scf/hour/component)": "1.6",
+          "Leaker Emission Factor (scm/hour/component)": "0.045"
+        },
+        {
+          "Service": "All Components – Light Crude Service",
+          "Component": "Pump",
+          "Leaker Emission Factor (scf/hour/component)": "3.7",
+          "Leaker Emission Factor (scm/hour/component)": "0.10"
+        },
+        {
+          "Service": "All Components – Light Crude Service",
+          "Component": "Agitator Seal",
+          "Leaker Emission Factor (scf/hour/component)": "3.7",
+          "Leaker Emission Factor (scm/hour/component)": "0.10"
+        },
+        {
+          "Service": "All Components – Light Crude Service",
+          "Component": "Other",
+          "Leaker Emission Factor (scf/hour/component)": "3.1",
+          "Leaker Emission Factor (scm/hour/component)": "0.088"
+        },
+        {
+          "Service": "All Components – Heavy Crude Service",
+          "Component": "Valve",
+          "Leaker Emission Factor (scf/hour/component)": "3.2",
+          "Leaker Emission Factor (scm/hour/component)": "0.091"
+        },
+        {
+          "Service": "All Components – Heavy Crude Service",
+          "Component": "Flange",
+          "Leaker Emission Factor (scf/hour/component)": "2.7",
+          "Leaker Emission Factor (scm/hour/component)": "0.076"
+        },
+        {
+          "Service": "All Components – Heavy Crude Service",
+          "Component": "Connector(other)",
+          "Leaker Emission Factor (scf/hour/component)": "1.0",
+          "Leaker Emission Factor (scm/hour/component)": "0.028"
+        },
+        {
+          "Service": "All Components – Heavy Crude Service",
+          "Component": "Open-Ended Line",
+          "Leaker Emission Factor (scf/hour/component)": "1.6",
+          "Leaker Emission Factor (scm/hour/component)": "0.045"
+        },
+        {
+          "Service": "All Components – Heavy Crude Service",
+          "Component": "Pump",
+          "Leaker Emission Factor (scf/hour/component)": "3.7",
+          "Leaker Emission Factor (scm/hour/component)": "0.105"
+        },
+        {
+          "Service": "All Components – Heavy Crude Service",
+          "Component": "Agitator Seal",
+          "Leaker Emission Factor (scf/hour/component)": "3.7",
+          "Leaker Emission Factor (scm/hour/component)": "0.105"
+        },
+        {
+          "Service": "All Components – Heavy Crude Service",
+          "Component": "Other",
+          "Leaker Emission Factor (scf/hour/component)": "3.1",
+          "Leaker Emission Factor (scm/hour/component)": "0.088"
+        },
+        {
+          "Service": "Onshoure Natural Gas Processing Plants Compressor Components, Gas Service",
+          "Component": "Valve",
+          "Leaker Emission Factor (scf/hour/component)": "14.84",
+          "Leaker Emission Factor (scm/hour/component)": "0.420"
+        },
+        {
+          "Service": "Onshoure Natural Gas Processing Plants Compressor Components, Gas Service",
+          "Component": "Connector",
+          "Leaker Emission Factor (scf/hour/component)": "5.59",
+          "Leaker Emission Factor (scm/hour/component)": "0.158"
+        },
+        {
+          "Service": "Onshoure Natural Gas Processing Plants Compressor Components, Gas Service",
+          "Component": "Open-Ended Line",
+          "Leaker Emission Factor (scf/hour/component)": "17.27",
+          "Leaker Emission Factor (scm/hour/component)": "0.489"
+        },
+        {
+          "Service": "Onshoure Natural Gas Processing Plants Compressor Components, Gas Service",
+          "Component": "Pressure Relief Valve",
+          "Leaker Emission Factor (scf/hour/component)": "39.66",
+          "Leaker Emission Factor (scm/hour/component)": "1.13"
+        },
+        {
+          "Service": "Onshoure Natural Gas Processing Plants Compressor Components, Gas Service",
+          "Component": "Meter",
+          "Leaker Emission Factor (scf/hour/component)": "19.33",
+          "Leaker Emission Factor (scm/hour/component)": "0.55"
+        },
+        {
+          "Service": "Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service",
+          "Component": "Valve",
+          "Leaker Emission Factor (scf/hour/component)": "6.42",
+          "Leaker Emission Factor (scm/hour/component)": "0.18"
+        },
+        {
+          "Service": "Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service",
+          "Component": "Connector",
+          "Leaker Emission Factor (scf/hour/component)": "5.71",
+          "Leaker Emission Factor (scm/hour/component)": "0.16"
+        },
+        {
+          "Service": "Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service",
+          "Component": "Open-Ended Line",
+          "Leaker Emission Factor (scf/hour/component)": "11.27",
+          "Leaker Emission Factor (scm/hour/component)": "0.32"
+        },
+        {
+          "Service": "Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service",
+          "Component": "Pressure Relief Valve",
+          "Leaker Emission Factor (scf/hour/component)": "2.01",
+          "Leaker Emission Factor (scm/hour/component)": "0.057"
+        },
+        {
+          "Service": "Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service",
+          "Component": "Meter",
+          "Leaker Emission Factor (scf/hour/component)": "2.93",
+          "Leaker Emission Factor (scm/hour/component)": "0.083"
+        }
+      ],
+      "markdown": "| Service | Component | Leaker Emission Factor (scf/hour/component) | Leaker Emission Factor (scm/hour/component) |\n| --- | --- | --- | --- |\n| All Components – Gas Service | Valve | 4.9 | 0.14 |\n| All Components – Gas Service | Flange | 4.1 | 0.12 |\n| All Components – Gas Service | Connector(other) | 1.3 | 0.037 |\n| All Components – Gas Service | Open-Ended Line | 2.8 | 0.079 |\n| All Components – Gas Service | Pressure Relief Valve | 4.5 | 0.13 |\n| All Components – Gas Service | Pump Seal | 3.7 | 0.10 |\n| All Components – Gas Service | Other | 4.5 | 0.13 |\n| All Components – Light Crude Service | Valve | 3.2 | 0.091 |\n| All Components – Light Crude Service | Flange | 2.7 | 0.076 |\n| All Components – Light Crude Service | Connector(other) | 1.0 | 0.028 |\n| All Components – Light Crude Service | Open-Ended Line | 1.6 | 0.045 |\n| All Components – Light Crude Service | Pump | 3.7 | 0.10 |\n| All Components – Light Crude Service | Agitator Seal | 3.7 | 0.10 |\n| All Components – Light Crude Service | Other | 3.1 | 0.088 |\n| All Components – Heavy Crude Service | Valve | 3.2 | 0.091 |\n| All Components – Heavy Crude Service | Flange | 2.7 | 0.076 |\n| All Components – Heavy Crude Service | Connector(other) | 1.0 | 0.028 |\n| All Components – Heavy Crude Service | Open-Ended Line | 1.6 | 0.045 |\n| All Components – Heavy Crude Service | Pump | 3.7 | 0.105 |\n| All Components – Heavy Crude Service | Agitator Seal | 3.7 | 0.105 |\n| All Components – Heavy Crude Service | Other | 3.1 | 0.088 |\n| Onshoure Natural Gas Processing Plants Compressor Components, Gas Service | Valve | 14.84 | 0.420 |\n| Onshoure Natural Gas Processing Plants Compressor Components, Gas Service | Connector | 5.59 | 0.158 |\n| Onshoure Natural Gas Processing Plants Compressor Components, Gas Service | Open-Ended Line | 17.27 | 0.489 |\n| Onshoure Natural Gas Processing Plants Compressor Components, Gas Service | Pressure Relief Valve | 39.66 | 1.13 |\n| Onshoure Natural Gas Processing Plants Compressor Components, Gas Service | Meter | 19.33 | 0.55 |\n| Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service | Valve | 6.42 | 0.18 |\n| Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service | Connector | 5.71 | 0.16 |\n| Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service | Open-Ended Line | 11.27 | 0.32 |\n| Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service | Pressure Relief Valve | 2.01 | 0.057 |\n| Onshore Natural Gas Processing Plants Non-Compressor Components, Gas Service | Meter | 2.93 | 0.083 |",
+      "qa_flags": [
+        "stitched_multipage"
+      ]
+    },
+    {
+      "table_id": "DOC_1FD64963_P011_TBL005",
+      "source_table_ids": [
+        "DOC_1FD64963_P011_TBL005",
+        "DOC_1FD64963_P012_TBL006"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        11,
+        12
+      ],
+      "caption": "Table 2.4: Emission Factors for Fugitive Emissions After the Implementation of a Formal DI&M Program",
+      "footnotes": [
+        "a Service types: GV=gas/vapor, LL=light liquid, All=all service types,",
+        "b THC = total hydrocarbons"
+      ],
+      "is_template": false,
+      "headers": [
+        "Sector",
+        "Component Type",
+        "Servicea",
+        "EF (scf THC/h/source)b",
+        "EF (scm THC/h/source)b"
+      ],
+      "records": [
+        {
+          "Sector": "Gas",
+          "Component Type": "Compressor Seals",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "41.97",
+          "EF (scm THC/h/source)b": "41.97"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Connector",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "0.03",
+          "EF (scm THC/h/source)b": "0.001"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Connector",
+          "Servicea": "LL",
+          "EF (scf THC/h/source)b": "0.01",
+          "EF (scm THC/h/source)b": "0.000"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Control Valve",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "1.57",
+          "EF (scm THC/h/source)b": "0.044"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Open-Ended Line",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "1.83",
+          "EF (scm THC/h/source)b": "0.052"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Pressure Relief Valve",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "0.01",
+          "EF (scm THC/h/source)b": "0.000"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Pump Seal",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "0.11",
+          "EF (scm THC/h/source)b": "0.003"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Regulator",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "1.51",
+          "EF (scm THC/h/source)b": "0.043"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Valve",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "0.02",
+          "EF (scm THC/h/source)b": "0.001"
+        },
+        {
+          "Sector": "Gas",
+          "Component Type": "Valve",
+          "Servicea": "LL",
+          "EF (scf THC/h/source)b": "0.03",
+          "EF (scm THC/h/source)b": "0.001"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Compressor Seals",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "0.58",
+          "EF (scm THC/h/source)b": "0.016"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Connector",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "0.02",
+          "EF (scm THC/h/source)b": "0.001"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Connector",
+          "Servicea": "LL",
+          "EF (scf THC/h/source)b": "0.01",
+          "EF (scm THC/h/source)b": "0.000"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Control Valve",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "3.55",
+          "EF (scm THC/h/source)b": "0.101"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Open-Ended Line",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "6.15",
+          "EF (scm THC/h/source)b": "0.174"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Pressure Relief Valve",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "0.01",
+          "EF (scm THC/h/source)b": "0.000"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Pump Seal",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "0.09",
+          "EF (scm THC/h/source)b": "0.003"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Regulator",
+          "Servicea": "All",
+          "EF (scf THC/h/source)b": "20.72",
+          "EF (scm THC/h/source)b": "0.587"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Valve",
+          "Servicea": "GV",
+          "EF (scf THC/h/source)b": "0.05",
+          "EF (scm THC/h/source)b": "0.001"
+        },
+        {
+          "Sector": "Oil",
+          "Component Type": "Valve",
+          "Servicea": "LL",
+          "EF (scf THC/h/source)b": "0.02",
+          "EF (scm THC/h/source)b": "0.001"
+        }
+      ],
+      "markdown": "| Sector | Component Type | Servicea | EF (scf THC/h/source)b | EF (scm THC/h/source)b |\n| --- | --- | --- | --- | --- |\n| Gas | Compressor Seals | GV | 41.97 | 41.97 |\n| Gas | Connector | GV | 0.03 | 0.001 |\n| Gas | Connector | LL | 0.01 | 0.000 |\n| Gas | Control Valve | GV | 1.57 | 0.044 |\n| Gas | Open-Ended Line | All | 1.83 | 0.052 |\n| Gas | Pressure Relief Valve | All | 0.01 | 0.000 |\n| Gas | Pump Seal | All | 0.11 | 0.003 |\n| Gas | Regulator | All | 1.51 | 0.043 |\n| Gas | Valve | GV | 0.02 | 0.001 |\n| Gas | Valve | LL | 0.03 | 0.001 |\n| Oil | Compressor Seals | GV | 0.58 | 0.016 |\n| Oil | Connector | GV | 0.02 | 0.001 |\n| Oil | Connector | LL | 0.01 | 0.000 |\n| Oil | Control Valve | GV | 3.55 | 0.101 |\n| Oil | Open-Ended Line | All | 6.15 | 0.174 |\n| Oil | Pressure Relief Valve | All | 0.01 | 0.000 |\n| Oil | Pump Seal | All | 0.09 | 0.003 |\n| Oil | Regulator | All | 20.72 | 0.587 |\n| Oil | Valve | GV | 0.05 | 0.001 |\n| Oil | Valve | LL | 0.02 | 0.001 |",
+      "qa_flags": [
+        "stitched_multipage"
+      ]
+    },
+    {
+      "table_id": "DOC_1FD64963_P012_TBL007",
+      "source_table_ids": [
+        "DOC_1FD64963_P012_TBL007",
+        "DOC_1FD64963_P013_TBL008"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        12,
+        13
+      ],
+      "caption": "Table 2.5: Correlation Equations and Peggeda Emission Factors for TOC",
+      "footnotes": [
+        "a pegged means instrument registers full scale b ppm = parts per million parts"
+      ],
+      "is_template": false,
+      "headers": [
+        "Source",
+        "Service",
+        "Equation",
+        "Pegged Value 10,000 ppmb",
+        "Pegged Value 100,000 ppm",
+        "Default Zero Emission Rates scf/hr/source",
+        "Default Zero Emission Rates scm/hr/source"
+      ],
+      "records": [
+        {
+          "Source": "Valves",
+          "Service": "All",
+          "Equation": "2.29E-06 x (SV)0.746",
+          "Pegged Value 10,000 ppmb": "0.064",
+          "Pegged Value 100,000 ppm": "0.140",
+          "Default Zero Emission Rates scf/hr/source": "3.06E-04",
+          "Default Zero Emission Rates scm/hr/source": "8.67E-06"
+        },
+        {
+          "Source": "Pump Seals",
+          "Service": "All",
+          "Equation": "5.03E-05 x (SV)0.610",
+          "Pegged Value 10,000 ppmb": "0.074",
+          "Pegged Value 100,000 ppm": "0.160",
+          "Default Zero Emission Rates scf/hr/source": "9.41E-04",
+          "Default Zero Emission Rates scm/hr/source": "2.67E-05"
+        },
+        {
+          "Source": "Connectors",
+          "Service": "All",
+          "Equation": "1.53E-06 x (SV)0.735",
+          "Pegged Value 10,000 ppmb": "0.028",
+          "Pegged Value 100,000 ppm": "0.030",
+          "Default Zero Emission Rates scf/hr/source": "2.94E-04",
+          "Default Zero Emission Rates scm/hr/source": "8.33E-06"
+        },
+        {
+          "Source": "Flanges",
+          "Service": "All",
+          "Equation": "4.61E-06 x (SV)0.703",
+          "Pegged Value 10,000 ppmb": "0.085",
+          "Pegged Value 100,000 ppm": "0.084",
+          "Default Zero Emission Rates scf/hr/source": "1.22E-05",
+          "Default Zero Emission Rates scm/hr/source": "3.44E-07"
+        },
+        {
+          "Source": "Open-End Lines",
+          "Service": "All",
+          "Equation": "2.20E-06 x (SV)0.704",
+          "Pegged Value 10,000 ppmb": "0.030",
+          "Pegged Value 100,000 ppm": "0.079",
+          "Default Zero Emission Rates scf/hr/source": "7.84E-05",
+          "Default Zero Emission Rates scm/hr/source": "2.22E-06"
+        },
+        {
+          "Source": "Others",
+          "Service": "All",
+          "Equation": "1.36E-05 x (SV)0.589",
+          "Pegged Value 10,000 ppmb": "0.073",
+          "Pegged Value 100,000 ppm": "0.110",
+          "Default Zero Emission Rates scf/hr/source": "1.57E-04",
+          "Default Zero Emission Rates scm/hr/source": "4.44E-06"
+        }
+      ],
+      "markdown": "| Source | Service | Equation | Pegged Value 10,000 ppmb | Pegged Value 100,000 ppm | Default Zero Emission Rates scf/hr/source | Default Zero Emission Rates scm/hr/source |\n| --- | --- | --- | --- | --- | --- | --- |\n| Valves | All | 2.29E-06 x (SV)0.746 | 0.064 | 0.140 | 3.06E-04 | 8.67E-06 |\n| Pump Seals | All | 5.03E-05 x (SV)0.610 | 0.074 | 0.160 | 9.41E-04 | 2.67E-05 |\n| Connectors | All | 1.53E-06 x (SV)0.735 | 0.028 | 0.030 | 2.94E-04 | 8.33E-06 |\n| Flanges | All | 4.61E-06 x (SV)0.703 | 0.085 | 0.084 | 1.22E-05 | 3.44E-07 |\n| Open-End Lines | All | 2.20E-06 x (SV)0.704 | 0.030 | 0.079 | 7.84E-05 | 2.22E-06 |\n| Others | All | 1.36E-05 x (SV)0.589 | 0.073 | 0.110 | 1.57E-04 | 4.44E-06 |",
+      "qa_flags": [
+        "stitched_multipage"
+      ]
+    },
+    {
+      "table_id": "DOC_1FD64963_P013_TBL009",
+      "source_table_ids": [
+        "DOC_1FD64963_P013_TBL009"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        13
+      ],
+      "caption": "Table 2.6: Default GRI\\EPA Methane Composition23",
+      "footnotes": [],
+      "is_template": false,
+      "headers": [
+        "Industry Segment",
+        "Average CH 4 Composition",
+        "Uncertainty"
+      ],
+      "records": [
+        {
+          "Industry Segment": "Production",
+          "Average CH 4 Composition": "78.8%",
+          "Uncertainty": "5.53%"
+        },
+        {
+          "Industry Segment": "Gas Processing",
+          "Average CH 4 Composition": "86.8%",
+          "Uncertainty": "6.54%"
+        },
+        {
+          "Industry Segment": "Transmission",
+          "Average CH 4 Composition": "93.4%",
+          "Uncertainty": "1.80%"
+        },
+        {
+          "Industry Segment": "Distribution",
+          "Average CH 4 Composition": "93.4%",
+          "Uncertainty": "1.80%"
+        }
+      ],
+      "markdown": "| Industry Segment | Average CH 4 Composition | Uncertainty |\n| --- | --- | --- |\n| Production | 78.8% | 5.53% |\n| Gas Processing | 86.8% | 6.54% |\n| Transmission | 93.4% | 1.80% |\n| Distribution | 93.4% | 1.80% |",
+      "qa_flags": []
+    },
+    {
+      "table_id": "DOC_1FD64963_P013_TBL010",
+      "source_table_ids": [
+        "DOC_1FD64963_P013_TBL010",
+        "DOC_1FD64963_P014_TBL011"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        13,
+        14
+      ],
+      "caption": "Table 2.7: Alternative Leak/No-Leak Emission Factors for OGI technologies",
+      "footnotes": [
+        "a g/h = grams per hour based on the U.S. EPA definition of a “leak” being greater than 10,000 ppm by OVA."
+      ],
+      "is_template": false,
+      "headers": [
+        "Component Type",
+        "Emission Factor Type",
+        "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a",
+        "col_4",
+        "col_5",
+        "col_6"
+      ],
+      "records": [
+        {
+          "Component Type": "",
+          "Emission Factor Type": "",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "3",
+          "col_4": "6",
+          "col_5": "30",
+          "col_6": "60"
+        },
+        {
+          "Component Type": "Valves",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "0.019",
+          "col_4": "0.043",
+          "col_5": "0.17",
+          "col_6": "0.27"
+        },
+        {
+          "Component Type": "Valves",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "55",
+          "col_4": "73",
+          "col_5": "140",
+          "col_6": "200"
+        },
+        {
+          "Component Type": "Valves",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "3",
+          "col_4": "6",
+          "col_5": "30",
+          "col_6": "60"
+        },
+        {
+          "Component Type": "Pumps, Compressors",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "0.096",
+          "col_4": "0.13",
+          "col_5": "0.59",
+          "col_6": "0.75"
+        },
+        {
+          "Component Type": "Pumps, Compressors",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "140",
+          "col_4": "160",
+          "col_5": "310",
+          "col_6": "350"
+        },
+        {
+          "Component Type": "Flanges",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "0.0026",
+          "col_4": "0.0041",
+          "col_5": "0.01",
+          "col_6": "0.014"
+        },
+        {
+          "Component Type": "Flanges",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "29",
+          "col_4": "45",
+          "col_5": "88",
+          "col_6": "120"
+        },
+        {
+          "Component Type": "Other components",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "0.007",
+          "col_4": "0.014",
+          "col_5": "0.051",
+          "col_6": "0.081"
+        },
+        {
+          "Component Type": "Other components",
+          "Emission Factor Type": "No-leak leak",
+          "Emission Factor (g/h/component) for Specified Leak Definition (g/h)a": "56",
+          "col_4": "75",
+          "col_5": "150",
+          "col_6": "210"
+        }
+      ],
+      "markdown": "| Component Type | Emission Factor Type | Emission Factor (g/h/component) for Specified Leak Definition (g/h)a | col_4 | col_5 | col_6 |\n| --- | --- | --- | --- | --- | --- |\n|  |  | 3 | 6 | 30 | 60 |\n| Valves | No-leak leak | 0.019 | 0.043 | 0.17 | 0.27 |\n| Valves | No-leak leak | 55 | 73 | 140 | 200 |\n| Valves | No-leak leak | 3 | 6 | 30 | 60 |\n| Pumps, Compressors | No-leak leak | 0.096 | 0.13 | 0.59 | 0.75 |\n| Pumps, Compressors | No-leak leak | 140 | 160 | 310 | 350 |\n| Flanges | No-leak leak | 0.0026 | 0.0041 | 0.01 | 0.014 |\n| Flanges | No-leak leak | 29 | 45 | 88 | 120 |\n| Other components | No-leak leak | 0.007 | 0.014 | 0.051 | 0.081 |\n| Other components | No-leak leak | 56 | 75 | 150 | 210 |",
+      "qa_flags": [
+        "stitched_multipage"
+      ]
+    },
+    {
+      "table_id": "DOC_1FD64963_P014_TBL012",
+      "source_table_ids": [
+        "DOC_1FD64963_P014_TBL012"
+      ],
+      "doc_id": "DOC_1FD64963",
+      "pages": [
+        14
+      ],
+      "caption": "Table 2.8: Default Density Values for Crude Oil and Natural Gas",
+      "footnotes": [],
+      "is_template": false,
+      "headers": [
+        "Fuel",
+        "Typical Density"
+      ],
+      "records": [
+        {
+          "Fuel": "Crude Oil",
+          "Typical Density": "873.46 kg/scm"
+        },
+        {
+          "Fuel": "Natural Gas",
+          "Typical Density": "0.6728 kg/scm"
+        }
+      ],
+      "markdown": "| Fuel | Typical Density |\n| --- | --- |\n| Crude Oil | 873.46 kg/scm |\n| Natural Gas | 0.6728 kg/scm |",
+      "qa_flags": []
+    }
+  ],
+  "figures": [
+    {
+      "image_id": "DOC_1FD64963_P015_FIG001",
+      "doc_id": "DOC_1FD64963",
+      "page": 15,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P015_FIG001.png",
+      "bbox": [
+        138.48,
+        133.57,
+        520.42,
+        370.03
+      ],
+      "width_px": 1062,
+      "height_px": 657,
+      "caption": "Exhibit B – Leak Detection Using Hand-Held Instruments 26,27",
+      "ocr_text": "f Bi Flanges @ cD | i Compressor Threaded fittings Qo Dehydrator. C0) Pneumatic Controller Stem packing",
+      "description": null,
+      "ocr_confidence": 59.35,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P015_FIG002",
+      "doc_id": "DOC_1FD64963",
+      "page": 15,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P015_FIG002.png",
+      "bbox": [
+        71.9,
+        430.17,
+        461.84,
+        647.92
+      ],
+      "width_px": 1084,
+      "height_px": 606,
+      "caption": "Exhibit B – Leak Detection Using Hand-Held Instruments 26,27",
+      "ocr_text": "Toxic Vapor Analyzer",
+      "description": null,
+      "ocr_confidence": 96.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P016_FIG003",
+      "doc_id": "DOC_1FD64963",
+      "page": 16,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P016_FIG003.png",
+      "bbox": [
+        86.5,
+        163.84,
+        328.2,
+        406.14
+      ],
+      "width_px": 672,
+      "height_px": 674,
+      "caption": "Exhibit C – Leak Detection Using Remote Leak Detection Instruments 28,29",
+      "ocr_text": null,
+      "description": null,
+      "ocr_confidence": 0.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P016_FIG004",
+      "doc_id": "DOC_1FD64963",
+      "page": 16,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P016_FIG004.png",
+      "bbox": [
+        360.25,
+        175.72,
+        529.07,
+        375.49
+      ],
+      "width_px": 470,
+      "height_px": 556,
+      "caption": "Exhibit C – Leak Detection Using Remote Leak Detection Instruments 28,29",
+      "ocr_text": null,
+      "description": null,
+      "ocr_confidence": 0.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P016_FIG005",
+      "doc_id": "DOC_1FD64963",
+      "page": 16,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P016_FIG005.png",
+      "bbox": [
+        64.0,
+        464.83,
+        590.95,
+        641.33
+      ],
+      "width_px": 1465,
+      "height_px": 491,
+      "caption": "Exhibit A – Sources of Equipment/Component Leaks 25",
+      "ocr_text": "Example ‘Scan Distance 5 m (50 ft) IR Beam ‘Footprint’ 9 m (16 ft) x.3 m(11 inches) @ 15 m(50ft) Background Methane ppm ‘Avg.Plume Concentration = 20 ppm Plume Width (Distance IR beam passes through plume) RMLD reading Sm x1 ppm) + (2m x 20ppm) IRBeam ‘Footprint’ =55 ppm-m 15 Meters",
+      "description": null,
+      "ocr_confidence": 76.92,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P017_FIG006",
+      "doc_id": "DOC_1FD64963",
+      "page": 17,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P017_FIG006.png",
+      "bbox": [
+        80.9,
+        141.45,
+        316.13,
+        327.61
+      ],
+      "width_px": 655,
+      "height_px": 519,
+      "caption": "Exhibit D – Leak Quantification Instruments 31,32",
+      "ocr_text": "——O——— ewer se eTE————— i eee",
+      "description": null,
+      "ocr_confidence": 22.5,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P017_FIG007",
+      "doc_id": "DOC_1FD64963",
+      "page": 17,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P017_FIG007.png",
+      "bbox": [
+        319.6,
+        154.25,
+        574.35,
+        337.2
+      ],
+      "width_px": 709,
+      "height_px": 509,
+      "caption": "Exhibit D – Leak Quantification Instruments 31,32",
+      "ocr_text": null,
+      "description": null,
+      "ocr_confidence": 0.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P017_FIG008",
+      "doc_id": "DOC_1FD64963",
+      "page": 17,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P017_FIG008.png",
+      "bbox": [
+        79.4,
+        392.3,
+        574.5,
+        575.18
+      ],
+      "width_px": 1376,
+      "height_px": 509,
+      "caption": null,
+      "ocr_text": ". o 2 @ E ° E o ¢ i o a =>",
+      "description": null,
+      "ocr_confidence": 48.54,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P018_FIG009",
+      "doc_id": "DOC_1FD64963",
+      "page": 18,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P018_FIG009.png",
+      "bbox": [
+        133.6,
+        143.8,
+        479.6,
+        407.72
+      ],
+      "width_px": 962,
+      "height_px": 734,
+      "caption": null,
+      "ocr_text": null,
+      "description": null,
+      "ocr_confidence": 0.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P018_FIG010",
+      "doc_id": "DOC_1FD64963",
+      "page": 18,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P018_FIG010.png",
+      "bbox": [
+        309.2,
+        455.2,
+        528.95,
+        624.55
+      ],
+      "width_px": 612,
+      "height_px": 471,
+      "caption": null,
+      "ocr_text": null,
+      "description": null,
+      "ocr_confidence": 0.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P018_FIG011",
+      "doc_id": "DOC_1FD64963",
+      "page": 18,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P018_FIG011.png",
+      "bbox": [
+        118.85,
+        478.74,
+        267.6,
+        622.12
+      ],
+      "width_px": 414,
+      "height_px": 400,
+      "caption": null,
+      "ocr_text": null,
+      "description": null,
+      "ocr_confidence": 0.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_1FD64963_P019_FIG012",
+      "doc_id": "DOC_1FD64963",
+      "page": 19,
+      "image_path": "data\\extracted\\figures\\DOC_1FD64963\\DOC_1FD64963_P019_FIG012.png",
+      "bbox": [
+        178.75,
+        145.36,
+        415.25,
+        343.37
+      ],
+      "width_px": 658,
+      "height_px": 551,
+      "caption": null,
+      "ocr_text": "Ultrasonic Meter ee “x",
+      "description": null,
+      "ocr_confidence": 64.25,
+      "enrichment_status": "skipped_vlm"
+    }
+  ],
+  "qa_stats": {
+    "raw_count": 12,
+    "stitched_count": 8,
+    "sector_propagations": 0,
+    "vertical_fills": 37,
+    "template_tables": 0
+  }
+}

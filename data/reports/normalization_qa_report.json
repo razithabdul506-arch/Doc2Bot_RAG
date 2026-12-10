@@ -1,0 +1,142 @@
+[
+  {
+    "doc_id": "DOC_11C74AF3",
+    "filename": "2017_OGMP-Appendix-A_CCAC.pdf",
+    "normalized_text_blocks": 9,
+    "table_stats": {
+      "raw_count": 2,
+      "stitched_count": 1,
+      "sector_propagations": 0,
+      "vertical_fills": 0,
+      "template_tables": 0
+    },
+    "figures_total": 15,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_737866BC",
+    "filename": "2017_OGMP-TGD1-Pneumatic-controls-and-pumps_CCAC.pdf",
+    "normalized_text_blocks": 107,
+    "table_stats": {
+      "raw_count": 8,
+      "stitched_count": 8,
+      "sector_propagations": 5,
+      "vertical_fills": 26,
+      "template_tables": 1
+    },
+    "figures_total": 6,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_1FD64963",
+    "filename": "2017_OGMP-TGD2-Fugitives_CCAC.pdf",
+    "normalized_text_blocks": 54,
+    "table_stats": {
+      "raw_count": 12,
+      "stitched_count": 8,
+      "sector_propagations": 0,
+      "vertical_fills": 37,
+      "template_tables": 0
+    },
+    "figures_total": 12,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_47CA8E73",
+    "filename": "2017_OGMP-TGD3-Centrifugal-Compressors_CCAC.pdf",
+    "normalized_text_blocks": 10,
+    "table_stats": {
+      "raw_count": 4,
+      "stitched_count": 4,
+      "sector_propagations": 0,
+      "vertical_fills": 0,
+      "template_tables": 0
+    },
+    "figures_total": 5,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_5000F1EE",
+    "filename": "2017_OGMP-TGD4-Reciprocating-Compressors_CCAC.pdf",
+    "normalized_text_blocks": 13,
+    "table_stats": {
+      "raw_count": 3,
+      "stitched_count": 3,
+      "sector_propagations": 0,
+      "vertical_fills": 2,
+      "template_tables": 0
+    },
+    "figures_total": 2,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_08A73B27",
+    "filename": "2017_OGMP-TGD5-Glycol-Dehydrators_CCAC.pdf",
+    "normalized_text_blocks": 9,
+    "table_stats": {
+      "raw_count": 2,
+      "stitched_count": 2,
+      "sector_propagations": 0,
+      "vertical_fills": 0,
+      "template_tables": 0
+    },
+    "figures_total": 5,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_1F9015F0",
+    "filename": "2017_OGMP-TGD6-Storage-Tanks_CCAC.pdf",
+    "normalized_text_blocks": 23,
+    "table_stats": {
+      "raw_count": 1,
+      "stitched_count": 1,
+      "sector_propagations": 0,
+      "vertical_fills": 0,
+      "template_tables": 0
+    },
+    "figures_total": 3,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_286711A8",
+    "filename": "2017_OGMP-TGD7-Liquids-unloading_CCAC.pdf",
+    "normalized_text_blocks": 83,
+    "table_stats": {
+      "raw_count": 5,
+      "stitched_count": 4,
+      "sector_propagations": 2,
+      "vertical_fills": 0,
+      "template_tables": 0
+    },
+    "figures_total": 4,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_BB3CC387",
+    "filename": "2017_OGMP-TGD8-Well-completions_CCAC.pdf",
+    "normalized_text_blocks": 15,
+    "table_stats": {
+      "raw_count": 2,
+      "stitched_count": 2,
+      "sector_propagations": 0,
+      "vertical_fills": 0,
+      "template_tables": 0
+    },
+    "figures_total": 4,
+    "figures_vlm_enriched": 0
+  },
+  {
+    "doc_id": "DOC_62748E02",
+    "filename": "2017_OGMP-TGD9-Casinghead-venting_CCAC.pdf",
+    "normalized_text_blocks": 13,
+    "table_stats": {
+      "raw_count": 2,
+      "stitched_count": 2,
+      "sector_propagations": 0,
+      "vertical_fills": 0,
+      "template_tables": 0
+    },
+    "figures_total": 4,
+    "figures_vlm_enriched": 0
+  }
+]

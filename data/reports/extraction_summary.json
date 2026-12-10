@@ -1,0 +1,112 @@
+[
+  {
+    "doc_id": "DOC_11C74AF3",
+    "filename": "2017_OGMP-Appendix-A_CCAC.pdf",
+    "text_blocks": 14,
+    "footnotes": 30,
+    "tables_total": 2,
+    "tables_accepted": 2,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 15
+  },
+  {
+    "doc_id": "DOC_737866BC",
+    "filename": "2017_OGMP-TGD1-Pneumatic-controls-and-pumps_CCAC.pdf",
+    "text_blocks": 112,
+    "footnotes": 17,
+    "tables_total": 8,
+    "tables_accepted": 7,
+    "tables_template": 1,
+    "tables_review": 0,
+    "figures_extracted": 6
+  },
+  {
+    "doc_id": "DOC_1FD64963",
+    "filename": "2017_OGMP-TGD2-Fugitives_CCAC.pdf",
+    "text_blocks": 58,
+    "footnotes": 15,
+    "tables_total": 12,
+    "tables_accepted": 12,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 12
+  },
+  {
+    "doc_id": "DOC_47CA8E73",
+    "filename": "2017_OGMP-TGD3-Centrifugal-Compressors_CCAC.pdf",
+    "text_blocks": 10,
+    "footnotes": 13,
+    "tables_total": 4,
+    "tables_accepted": 4,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 5
+  },
+  {
+    "doc_id": "DOC_5000F1EE",
+    "filename": "2017_OGMP-TGD4-Reciprocating-Compressors_CCAC.pdf",
+    "text_blocks": 15,
+    "footnotes": 5,
+    "tables_total": 3,
+    "tables_accepted": 3,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 2
+  },
+  {
+    "doc_id": "DOC_08A73B27",
+    "filename": "2017_OGMP-TGD5-Glycol-Dehydrators_CCAC.pdf",
+    "text_blocks": 11,
+    "footnotes": 9,
+    "tables_total": 2,
+    "tables_accepted": 2,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 5
+  },
+  {
+    "doc_id": "DOC_1F9015F0",
+    "filename": "2017_OGMP-TGD6-Storage-Tanks_CCAC.pdf",
+    "text_blocks": 27,
+    "footnotes": 13,
+    "tables_total": 1,
+    "tables_accepted": 1,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 3
+  },
+  {
+    "doc_id": "DOC_286711A8",
+    "filename": "2017_OGMP-TGD7-Liquids-unloading_CCAC.pdf",
+    "text_blocks": 88,
+    "footnotes": 14,
+    "tables_total": 5,
+    "tables_accepted": 5,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 4
+  },
+  {
+    "doc_id": "DOC_BB3CC387",
+    "filename": "2017_OGMP-TGD8-Well-completions_CCAC.pdf",
+    "text_blocks": 17,
+    "footnotes": 5,
+    "tables_total": 2,
+    "tables_accepted": 2,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 4
+  },
+  {
+    "doc_id": "DOC_62748E02",
+    "filename": "2017_OGMP-TGD9-Casinghead-venting_CCAC.pdf",
+    "text_blocks": 14,
+    "footnotes": 7,
+    "tables_total": 2,
+    "tables_accepted": 2,
+    "tables_template": 0,
+    "tables_review": 0,
+    "figures_extracted": 4
+  }
+]

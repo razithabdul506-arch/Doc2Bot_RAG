@@ -1,0 +1,518 @@
+{
+  "doc_id": "DOC_47CA8E73",
+  "filename": "2017_OGMP-TGD3-Centrifugal-Compressors_CCAC.pdf",
+  "page_count": 13,
+  "text_blocks": [
+    {
+      "block_id": "DOC_47CA8E73_P001_TXT0001",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "SG17.1. 3"
+    },
+    {
+      "block_id": "DOC_47CA8E73_P001_TXT0002",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 1,
+      "page_end": 1,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "TECHNICAL GUIDANCE DOCUMENT NUMBER 3: CENTRIFUGAL COMPRESSORS WITH “WET” (OIL) SEALS Introduction This is a technical guidance document for Partners to the CCAC Oil and Gas Methane Partnership (OGMP). This document is one in a series that describes a core source of methane emissions. The document introduces suggested source-specific methodologies for quantifying methane emissions and describes established mitigation options that Partners should reference when determining if the source is “mitigated”.1 The OGMP recognizes that the equipment and processes described in these documents are found in a variety of oil and gas operations, including onshore, offshore, and remote operations, and the way in which the emissions are quantified and mitigated may vary across locations and operational environments. As such, operational conditions, as well as logistical, safety, and cost considerations, must be evaluated on a case-by-case basis. The OGMP assumes that methane emission mitigation actions that require shut-downs of non-redundant equipment/processes (e.g., that would stop operations) would be carried out during regularly scheduled maintenance activities, unless the Partner deems the corrective action to be worthy of an early/additional shut-down. Description of Source Centrifugal compressors have seals on the rotating shafts that prevent the high-pressure natural gas from escaping the compressor casing. These seals can be high-pressure oil (\"wet”) seals or mechanical gas (“dry”) seals, which act as barriers against escaping gas. The wet seal centrifugal compressors circulate oil under high pressure between rings around the compressor shaft, forming a barrier against the compressed gas to prevent its escape to the atmosphere. Figure 3.12 presents a typical wet seal setup, where the seal oil enters through the inlet (top) and provides a barrier by forming two thin films under higher pressure between the center rotating ring and the two stationary rings."
+    },
+    {
+      "block_id": "DOC_47CA8E73_P004_TXT0003",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 4,
+      "page_end": 4,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Direct measurements provide a flow rate for whole gas that is then converted to methane emissions using the methane content of the gas being compressed, and then extrapolated over the entire year. An annual volume of methane emissions is calculated by multiplying the measured methane emission flow rate by the operating hours of the compressor. Partners should express the vapor volumes at relevant temperature and pressure conditions to avoid potential miscalculations and reporting inconsistencies. Prior to measurement, it is important to determine where the gas stream resulting from seal oil degassing is routed to help ensure that the measurement point(s) are accurately identified. Typically, emissions from centrifugal compressor degassing systems are routed through a single vent stack. However, each compressor and facility setup is unique, and a compressor can potentially have multiple degassing vent stacks. Similarly, a centrifugal compressor might have a vent for its lubricating oil, which could potentially be confused with the seal oil vent. This can be determined using seal oil and lubricating oil design drawings and tracing the pipelines in the facility from the seals and degassing tank vent to the atmosphere. Observing the two vents with an IR leak imaging camera will readily show substantially more vent emissions from seal oil than lube oil vents. Compressors housed in buildings normally have vents that are routed outside the compressor building through the roof or side walls, so it may not always be clear which vent corresponds with respective wet seals. Consequently, to avoid confusion, Partners should confirm the wet seal compressor vents by tracing piping from the source to the end point and observing the vents with an IR leak imaging camera. Surveying the vents and the compressor with an infrared (IR) leak imaging camera (designed to visually identify hydrocarbon emissions) will identify emission points that should be measured. Examining compressors where the gas is routed to a source other than the vent is also beneficial to identify any unexpected emissions. Possible routes for degassed methane from wet seals include compressor suction, VRUs, fuel gas (high or low pressure), flare, and atmosphere. However, leak detection should be performed on any other piping or equipment connected to the wet seal compressor. Recommended measurement tools include the following:"
+    },
+    {
+      "block_id": "DOC_47CA8E73_P004_TXT0004",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 4,
+      "page_end": 4,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• Vane anemometer. • Hotwire anemometer. • Turbine meter. • Hi-flow sampler. For more details regarding each measurement tool, including applicability and measurement methods, please refer to Appendix A. • Emission Factor Approach: If direct measurement is not possible, Partners should instead use an emission factor method. Using this method, Partners apply an emission factor that represents emissions of methane volume per year per compressor, adjusted for the actual operating factor of the compressors (i.e., the percentage of time in a year that a compressor is in operating mode). Partners are encouraged to use emission factors that best represent conditions and practices at their facilities. Table 3.2 presents default methane emission factors for centrifugal compressors with wet oil seals in gas processing plants."
+    },
+    {
+      "block_id": "DOC_47CA8E73_P006_TXT0005",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 6,
+      "page_end": 6,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "• One small seal oil/gas disengagement vessel for each compressor seal. • A gas demister/knock-out vessel (can be used for multiple compressors). • Piping to route the recovered gas to chosen use (compressor suction, fuel gas, flare, etc.). • Pressure and level control instrumentation. Methane Emission Reduction Estimate Partners can reduce their emissions by an estimated 95 percent if degassing emissions are recovered at intermediate pressure and routed for other uses.8 Therefore, the estimated methane emissions for a “mitigated” centrifugal compressor with degassing recovery will be 5 percent of the unmitigated volume of emissions. Economic Considerations9,10 The analysis for installing a wet seal degassing recovery system should consider the capital and operational costs along with the natural gas savings. The economics for recovering wet seal degassing losses may be compelling. Assuming two seals per centrifugal compressor and two stages of demisting (for routing to a high-quality gas line), equipment and installation costs for this technology are estimated to be approximately $33,000 per wet seal compressor.11 This capital investment per compressor includes the cost of a seal oil/gas disengagement vessel for each compressor seal, two gas demister vessels, new piping, the appropriate pressure and flow controls, and the labor to design and install the equipment. Operating and maintenance (O&M) costs are expected to be minimal. Since multiple compressors at a compressor station can be piped to a single gas demister and filtering system, the economics become more compelling for multiple compressors at a single facility. In a facility with four centrifugal compressors, the total installation and equipment cost is approximately $90,000. This includes the cost of eight seal oil/gas disengagement vessels (two per compressor), two gas demister vessels (to ensure all remaining seal oil mist is removed), relevant piping, pressure and level control instrumentation, and labor to design and install the equipment. Table 3.3 presents a cost breakdown for both the single compressor and facility scenarios."
+    },
+    {
+      "block_id": "DOC_47CA8E73_P008_TXT0006",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 8,
+      "page_end": 8,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "vented. Therefore, 615.6 Mscm (21.7 MMscf) of methane is recovered per centrifugal compressor and displaces the same volume in fuel gas and/or sales gas. Assuming a gas price of $3 per Mscf and that the recovered gas is close to pipeline quality, revenue from degassing recovery is estimated to be $65,400 per year per centrifugal compressor. A station with four centrifugal compressors connected to a wet seal degassing recovery system could potentially earn revenues of $261,600 per year. Mitigation Option B – The gas is separated from the seal oil at atmospheric pressure and is routed to a VRU for beneficial use or for flaring. Partners can reduce their centrifugal compressor wet seal methane emissions by routing seal oil atmospheric degassing vents to a nearby VRU, for posterior beneficial use or flaring. VRUs compress atmospheric pressure gas so that it can either be directed to productive use or be routed to flaring, which normally provides a better environmental solution than direct venting of seal gas. Operational Considerations To implement this project successfully, Partners need to ensure primarily that the VRU (existing or new) has enough capacity to handle the additional recovered gas from the centrifugal compressor(s), which can be significant. Because VRUs are typically associated with hydrocarbon liquid storage tank emissions, which fluctuate as tanks fill and empty, a good rule of thumb is to have the VRU’s capacity equal to double the average daily volume of gas recovered.13 For example, to handle 30 Mscf (0.85 Mscm) per day of gas, a VRU should have a capacity of at least 60 Mscf (1.7 Mscm) per day. This project can typically be implemented with the compressor(s) online, with the final seal oil degassing vent piping connections made during compressor shutdown. Assuming a VRU is already present and connected to a fixed-roof atmospheric pressure hydrocarbon liquid storage tank, equipment includes piping installed to route the recovered gas to the tank vapor space or VRU suction manifold. 14 If a Partner decides to install a new VRU to capture vented emissions, the CCAC OGMP recommends that the Partner considers all potential emissions sources that can be routed to the VRU and set operational parameters accordingly. The CCAC OGMP Technical Guidance Document Number 6 (Hydrocarbon Liquid Storage Tanks) provides more details about installing a new VRU. Partners should also consider the overall greenhouse gas (GHG) emission load associated with the additional electricity requirements to run the VRU against the base case (i.e., emissions from wet oil seal being directly vented to atmosphere). Methane Emission Reduction Estimate It is estimated that Partners can reduce emissions by 95 percent if degassing emissions are recovered at atmospheric pressure and routed to a nearby VRU.15 Therefore, the estimated methane emissions for a “mitigated” centrifugal compressor with degassing recovery will be 5 percent of the unmitigated volume of emissions."
+    },
+    {
+      "block_id": "DOC_47CA8E73_P009_TXT0007",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 9,
+      "page_end": 9,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Economic Considerations This mitigation option’s economics may be compelling, especially if the seal oil degassing vent lines are routed to an existing VRU which has sufficient capacity to handle an increase in throughput. Partners should note that increasing the VRU’s throughput increases its annual electricity costs. However, normally there are no significant capital costs to route gas to an existing VRU because the cost of additional piping is minimal. For a VRU with 100 Mscf (2.8 Mscm) per day of capacity, the value of the gas recovered annually would be approximately $52,000.16 Compared to the incremental electricity costs (for how much energy is required to pump gas to a 100-psig (7 kg/cm2) sales line) and provided there’s sufficient capacity in the existing VRU and that there is beneficial use for the gas (for sale and/or use as fuel gas), the value of the gas recovered offsets the additional costs and the project payback is immediate. The economics may shift if the recovered gas has no beneficial use and is recovered to be sent to flare. Nonetheless, under these circumstances, there is still a significant environmental benefit, which should not be ignored. The Hydrocarbon Liquid Storage Tanks technical guidance document contains more details about the economics of installing a new VRU. Mitigation Option C - Convert centrifugal compressor wet seals to dry seals. Installing mechanical dry seals on existing wet seal compressors is another alternative to reducing methane emissions. The mechanical dry seal system does not use any circulating seal oil, and thereby is less expensive to purchase, operate, and maintain for new compressors. Dry seals operate mechanically under the opposing force created by hydrodynamic grooves and static pressure. Hydrodynamic grooves are etched into the surface of the rotating ring(s) affixed to the compressor shaft. Often dry seals come with two or three pairs of rings (tandem) in the seal housing. When the compressor is not rotating, the stationary ring(s) in the seal housing are pressed against the rotating ring(s) by springs. When the compressor shaft rotates at high speed, compressed gas has only one pathway to leak down the shaft, and that is between the rotating and stationary rings. This gas is pumped between the rings by grooves in the rotating ring. The opposing force of high-pressure gas pumped between the rings and springs pushing the rings together creates a very thin gap between the rings through which little gas can leak. While the compressor is operating, the rings are not in contact with each other, and therefore, do not wear or need lubrication. O-rings seal the stationary rings in the seal case. Operational Considerations Dry seals are applicable for centrifugal compressors operating up to 3,000 psig (210 kg/cm2) pressure and 400 degrees Fahrenheit (204 degrees Centigrade).17 In addition, dry seals typically include a purge gas system, especially when compressing highly corrosive or toxic gas such as hydrogen sulfide."
+    },
+    {
+      "block_id": "DOC_47CA8E73_P010_TXT0008",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 10,
+      "page_end": 10,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Dry seals are mechanically simpler than seal oil lubricating systems because there is no need for oil circulation and treatment equipment. Given that dry seals have fewer ancillary components, they generally consume less power and have higher overall reliability and less downtime. Implementing this technology requires a lengthy and often expensive compressor shutdown to open the compressor case, lift the rotor, remove the existing wet seal rings, and install the dry seal rings on the compressor shaft at both ends. The seal oil system, including piping, instrumentation, flash tanks, and pumps, can be removed from the compressor site as well. Dry seal conversions might not be possible on some compressors because of housing design or operational requirements, in which case the entire wet seal compressor will have to be replaced by a dry seal compressor. About 90 percent of all new compressors come with dry seals. Therefore, when purchasing a new compressor, partners should ensure that it includes a dry seal. Methane Emission Reduction Estimate Partners will determine the amount of methane emissions reduction achieved through conversion to dry seals as the difference between measured emissions from the wet seal configuration and the dry seal configuration. Partners should measure the emissions before installing the dry seals and again a month after installation. Alternatively, Partners can use the default emission factors for dry seal centrifugal compressors, which are presented in Table 3.4, as a proxy. If dry seals use natural gas as the seal barrier fluid, then the amount of barrier fluid needs to be added to the seal leakage figures."
+    },
+    {
+      "block_id": "DOC_47CA8E73_P011_TXT0009",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 11,
+      "page_end": 11,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "monitoring instruments. Depending on location, type of equipment, number of controls, and availability of components, costs can range from $40,500 to $135,000 for the ancillary equipment.20 OGMP estimates that costs for implementing dry seals is approximately $324,000 per compressor (including $162,000 in costs for two dry seals per compressor21 and $162,000 in other costs for engineering and equipment installation), based on replacing fully functioning wet seals.22 Wet seal systems may periodically need to be replaced for operational reasons. If this is the case, costeffectiveness calculations should consider only the incremental cost of installing dry seals compared to simply replacing the wet seals. The costs of replacing wet seals typically range between $6,750 and $8,100 per inch ($2,660 and $3,190 per centimeter) of shaft diameter. Additional costs of ancillary equipment for wet seals could be up to $270,000, which would include the seal oil circulation pumps, oil heaters, fan coolers, degassing unit, and controls.23 These ancillary facility costs are the same for both the single and dual seal compressor types. If wet seals were due to be replaced anyway, Partners may find that the cost of replacing wet seals with dry seals is not significantly more, and may select this option based on the additional operational and emission reduction benefits. Savings from implementing this technology include reduced O&M costs and reduced natural gas losses (in relation to the case where the wet seal gas was routed to flare or vent, and not recovered for beneficial use). Annual O&M costs can be as high as $140,000 for wet seals.24 However, since dry seals do not require as much equipment (e.g., oil pumps, heaters), power, and downtime, annual O&M costs for dry seals typically range from $8,400 to $14,000.25 Therefore, Partners can save as much as $131,600 in O&M costs by not having to purchase replacement seal oil periodically and electricity to power seal oil pumps and cooling fans. Furthermore, Partners may save on compressor and pipeline maintenance as seal oil can clog and foul internal compressor parts and pipelines. These operational benefits of converting to dry seals are estimated to save approximately 20,000 Mscf (567 Mscm) of gas per year.26 At an assumed gas price of $3 per Mscf, that is equivalent to $60,000 in additional revenue. For further information and detailed economic analysis, set up a free account with the Fluid Sealing Association to access the Lifecycle Cost Calculator.27"
+    },
+    {
+      "block_id": "DOC_47CA8E73_P012_TXT0010",
+      "doc_id": "DOC_47CA8E73",
+      "page_start": 12,
+      "page_end": 12,
+      "section": "Document Header",
+      "is_heading": false,
+      "content_type": "text",
+      "text": "Seal oil circulation pump"
+    }
+  ],
+  "footnotes": [
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 1,
+      "text": "1 For reporting purposes as described in the CCAC Oil and Gas Methane Partnership Framework, Section 3. 2 EPA. Wet Seal Degassing Recovery System for Centrifugal Compressors. June 2016. https://www.epa.gov/sites/production/files/201606/documents/capturemethanefromcentrifugalcompressionsealoildegassing.pdf.",
+      "bbox": [
+        72.02,
+        664.24,
+        462.78,
+        706.51
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 2,
+      "text": "3 Global Methane Initiative All-Partnership Meeting, Oil and Gas Subcommittee – Technical and Policy Sessions, Krakow, Poland, October 14, 2011: “Routing Centrifugal Compressor Seal Oil De-gassing Emissions to Fuel Gas as an Alternative to Installing Dry Seals,” presented by BP",
+      "bbox": [
+        72.02,
+        676.54,
+        542.44,
+        720.27
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 3,
+      "text": "4 “Flare” in this document refers to vertical combustion devices using an open or enclosed flame. 5 Partners should conduct measurements with appropriately calibrated instruments and per the instrument manufacturer instructions. Measurements should also be conducted in different operating conditions, to the extent that those can affect emissions levels. Appendix A to the Technical Guidance Documents includes guidance on instrument use. Partners seeking to generate Emission Factors for their operations should use direct measurement based on a statistically sound number of measurements and gas analyses to understand the content of methane and other valuable hydrocarbons. 6 Greenhouse Gas Reporting Program, Subpart W – Petroleum and Natural Gas Systems, Section 98.233 Calculating GHG Emissions, 40CFR98.233(o). http://www.ecfr.gov/cgi-bin/textidx?SID=5f683140b2cb15cf1e9732111939df98&mc=true&node=se40.21.98_1233&rgn=div8.",
+      "bbox": [
+        72.02,
+        621.88,
+        542.14,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 5,
+      "text": "7 Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990-2014. Annex 3. April 2016. https://www.epa.gov/sites/production/files/2016-04/documents/us-ghg-inventory-2016-annex-3-additionalsource-or-sink-categories-part-a.pdf section 3.5, table A-136.",
+      "bbox": [
+        72.02,
+        662.14,
+        538.38,
+        719.91
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 6,
+      "text": "8 EPA. 40 CFR Part 60, Subpart OOOO: Oil and Natural Gas Sector: New Source Performance Standards and National Emission Standards for Hazardous Air Pollutants Reviews. Final Rule. August 16, 2012. Federal Register page 49523. http://www.gpo.gov/fdsys/pkg/FR-2012-08-16/pdf/2012-16806.pdf. 9 Fluid Sealing Association Lifecycle Cost Calculator, http://FSAKnowledgeBase.org/CompressorLCC.php.",
+      "bbox": [
+        72.02,
+        606.04,
+        529.74,
+        650.62
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 6,
+      "text": "10 EPA. Wet Seal Degassing Recovery System for Centrifugal Compressors. June 2016. https://www.epa.gov/sites/production/files/201606/documents/capturemethanefromcentrifugalcompressionsealoildegassing.pdf . 11 Many of the example cited in this section are based on Partner experience in the United States. Individual circumstances, in the United States or not, can vary.",
+      "bbox": [
+        72.02,
+        652.48,
+        541.97,
+        706.51
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 7,
+      "text": "12 EPA. Wet Seal Degassing Recovery System for Centrifugal Compressors. June 2016. https://www.epa.gov/sites/production/files/201606/documents/capturemethanefromcentrifugalcompressionsealoildegassing.pdf.",
+      "bbox": [
+        72.02,
+        689.32,
+        392.46,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 8,
+      "text": "13 EPA. Lessons Learned: Installing Vapor Recovery Units on Storage Tanks. June 2016. https://www.epa.gov/sites/production/files/2016-06/documents/ll_final_vap.pdf. 14 Note that a VRU draws low-pressure gas from a tank vapor space, into which gas lines of various pressures can be injected, using the large tank vapor volume to dampen out the flows. In cases where the pressure difference among gas lines is large, pressure regulators may be required. 15 EPA. Lessons Learned: Installing Vapor Recovery Units on Storage Tanks. June 2016. https://www.epa.gov/sites/production/files/2016-06/documents/ll_final_vap.pdf.",
+      "bbox": [
+        72.02,
+        644.68,
+        541.87,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 9,
+      "text": "16 Ibid. (Assuming 95 percent of total gas recovered at $3 per Mcf x 1/2 design capacity x 365 days.) 17 EPA. Lessons Learned: Replacing Wet Seals with Dry Seals In Centrifugal Compressors. June 2016. https://www.epa.gov/sites/production/files/2016-06/documents/ll_wetseals.pdf.",
+      "bbox": [
+        72.02,
+        686.6,
+        437.36,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 10,
+      "text": "18 Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990-2014. Annex 3. April 2016. https://www.epa.gov/sites/production/files/2016-04/documents/us-ghg-inventory-2016-annex-3-additional-source-orsink-categories-part-a.pdf, mention the table….. 19 EPA. Lessons Learned: Replacing Wet Seals with Dry Seals In Centrifugal Compressors. June 2016. https://www.epa.gov/sites/production/files/2016-06/documents/ll_wetseals.pdf.",
+      "bbox": [
+        72.02,
+        640.18,
+        533.02,
+        706.51
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 11,
+      "text": "20 Ibid. 21 EPA. Lessons Learned: Replacing Wet Seals with Dry Seals In Centrifugal Compressors. June 2016. https://www.epa.gov/sites/production/files/2016-06/documents/ll_wetseals.pdf (note: $13,000 per shaft-inch). 22 Ibid. 23 Ibid. 24 Ibid. 25 Ibid. 26 Note: Based on the difference between typical vent rates of wet and dry seals (i.e., 47.7 scfm versus 6 scfm) on a two-seal compressor operating 8,000 hours/year. 27 Fluid Sealing Association Lifecycle Cost Calculator, http://FSAKnowledgeBase.org/CompressorLCC.php",
+      "bbox": [
+        72.02,
+        598.36,
+        527.03,
+        719.83
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 12,
+      "text": "28 International Conference: Methane Emissions Control in the Russian Oil and Gas Sector Achieving Global, National and Local Benefits, Moscow, Russia, October 10, 2012: “Routing Centrifugal Compressor Seal Oil De-gassing Emissions to Fuel Gas as an Alternative to Installing Dry Seals,” presented by EPA 29 Global Methane Initiative All-Partnership Meeting, Oil and Gas Subcommittee – Technical and Policy Sessions, Krakow, Poland, October 14, 2011: “Routing Centrifugal Compressor Seal Oil De-gassing Emissions to Fuel Gas as an Alternative to Installing Dry Seals,” presented by BP",
+      "bbox": [
+        72.02,
+        644.26,
+        542.59,
+        720.07
+      ]
+    },
+    {
+      "doc_id": "DOC_47CA8E73",
+      "page": 13,
+      "text": "30 Global Methane Initiative All-Partnership Meeting, Oil and Gas Subcommittee – Technical and Policy Sessions, Krakow, Poland, October 14, 2011: “Routing Centrifugal Compressor Seal Oil De-gassing Emissions to Fuel Gas as an Alternative to Installing Dry Seals,” presented by BP",
+      "bbox": [
+        72.02,
+        676.54,
+        542.6,
+        720.27
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "DOC_47CA8E73_P003_TBL001",
+      "source_table_ids": [
+        "DOC_47CA8E73_P003_TBL001"
+      ],
+      "doc_id": "DOC_47CA8E73",
+      "pages": [
+        3
+      ],
+      "caption": "Table 3.1: Configurations for Wet Oil Seal Compressor Degassing Systems",
+      "footnotes": [
+        "A Expected emissions levels considering mitigation option is in place and functioning properly (e.g., intermediate",
+        "degassing system is not malfunctioning, dry seal is not malfunctioning, flare is not extinguished, etc.)."
+      ],
+      "is_template": false,
+      "headers": [
+        "Configuration",
+        "Mitigated or Unmitigated"
+      ],
+      "records": [
+        {
+          "Configuration": "Seal oil is degassed at atmospheric pressure and the gas is routed to an open vent stack. Exhibit A",
+          "Mitigated or Unmitigated": "Unmitigated"
+        },
+        {
+          "Configuration": "Seal oil is degassed at intermediate pressure and intermediate pressure gas is routed to an open vent stack; seal oil is degassed again at atmospheric pressure, venting the small portion of gas remaining in the oil to the atmosphere. Exhibit A",
+          "Mitigated or Unmitigated": "Unmitigated"
+        },
+        {
+          "Configuration": "Seal oil is degassed at intermediate pressure and intermediate pressure gas is routed to productive use (e.g., compressor suction, fuel gas) or routed to flare4; seal oil is degassed again at atmospheric pressure, venting the small portion of gas remaining in the oil to the atmosphere. Exhibit B",
+          "Mitigated or Unmitigated": "Mitigated (if confirmed to be functioning with lowA or no emissions) (OPTION A)"
+        },
+        {
+          "Configuration": "Seal oil is degassed at atmospheric pressure and the gas is recovered and used (e.g., routed to a vapor recovery unit (VRU) or other destination and not vented) or flared. Exhibit B",
+          "Mitigated or Unmitigated": "Mitigated (if confirmed to be functioning with lowA or no emissions) (OPTION B)"
+        },
+        {
+          "Configuration": "Wet oil seal is replaced by a mechanical dry seal. Exhibit C",
+          "Mitigated or Unmitigated": "Mitigated (if confirmed to be functioning with lowA or no emissions) (OPTION C)"
+        }
+      ],
+      "markdown": "| Configuration | Mitigated or Unmitigated |\n| --- | --- |\n| Seal oil is degassed at atmospheric pressure and the gas is routed to an open vent stack. Exhibit A | Unmitigated |\n| Seal oil is degassed at intermediate pressure and intermediate pressure gas is routed to an open vent stack; seal oil is degassed again at atmospheric pressure, venting the small portion of gas remaining in the oil to the atmosphere. Exhibit A | Unmitigated |\n| Seal oil is degassed at intermediate pressure and intermediate pressure gas is routed to productive use (e.g., compressor suction, fuel gas) or routed to flare4; seal oil is degassed again at atmospheric pressure, venting the small portion of gas remaining in the oil to the atmosphere. Exhibit B | Mitigated (if confirmed to be functioning with lowA or no emissions) (OPTION A) |\n| Seal oil is degassed at atmospheric pressure and the gas is recovered and used (e.g., routed to a vapor recovery unit (VRU) or other destination and not vented) or flared. Exhibit B | Mitigated (if confirmed to be functioning with lowA or no emissions) (OPTION B) |\n| Wet oil seal is replaced by a mechanical dry seal. Exhibit C | Mitigated (if confirmed to be functioning with lowA or no emissions) (OPTION C) |",
+      "qa_flags": []
+    },
+    {
+      "table_id": "DOC_47CA8E73_P005_TBL002",
+      "source_table_ids": [
+        "DOC_47CA8E73_P005_TBL002"
+      ],
+      "doc_id": "DOC_47CA8E73",
+      "pages": [
+        5
+      ],
+      "caption": "Table 3.2: Default Emission Factors for Centrifugal Compressors with Wet Seals7",
+      "footnotes": [
+        "Note: Emission factors are based upon data from compressors operated outside of the United States and for",
+        "natural gas processing stage.",
+        "scm: Standard cubic meters of CH .",
+        "4"
+      ],
+      "is_template": false,
+      "headers": [
+        "Source",
+        "Methane Emission FactorA - (scm/minute/ compressor)",
+        "Methane Emission FactorA - (scm/hour/ compressor)",
+        "Methane Emission FactorA - (scf/minute/ compressor)",
+        "Methane Emission FactorA - (scf/hour/ compressor)"
+      ],
+      "records": [
+        {
+          "Source": "Centrifugal compressor with wet seal (“Unmitigated”)",
+          "Methane Emission FactorA - (scm/minute/ compressor)": "1.01",
+          "Methane Emission FactorA - (scm/hour/ compressor)": "60.6",
+          "Methane Emission FactorA - (scf/minute/ compressor)": "35.7",
+          "Methane Emission FactorA - (scf/hour/ compressor)": "2,140"
+        }
+      ],
+      "markdown": "| Source | Methane Emission FactorA - (scm/minute/ compressor) | Methane Emission FactorA - (scm/hour/ compressor) | Methane Emission FactorA - (scf/minute/ compressor) | Methane Emission FactorA - (scf/hour/ compressor) |\n| --- | --- | --- | --- | --- |\n| Centrifugal compressor with wet seal (“Unmitigated”) | 1.01 | 60.6 | 35.7 | 2,140 |",
+      "qa_flags": []
+    },
+    {
+      "table_id": "DOC_47CA8E73_P007_TBL003",
+      "source_table_ids": [
+        "DOC_47CA8E73_P007_TBL003"
+      ],
+      "doc_id": "DOC_47CA8E73",
+      "pages": [
+        7
+      ],
+      "caption": "Table 3.3: Wet Seal Degassing Recovery System Installation and Equipment Costs, Two Scenarios12",
+      "footnotes": [
+        "A Assumed two seals per centrifugal compressor and four centrifugal compressors at the station. An",
+        "individual seal oil/gas disengagement vessel costs $9,500 per seal."
+      ],
+      "is_template": false,
+      "headers": [
+        "Equipment",
+        "One Centrifugal Compressor, Capital Cost ($2011)",
+        "Centrifugal Compressor (x4) Station, Capital Cost ($2011)"
+      ],
+      "records": [
+        {
+          "Equipment": "Seal Oil Gas Disengagement VesselsA",
+          "One Centrifugal Compressor, Capital Cost ($2011)": "$19,000",
+          "Centrifugal Compressor (x4) Station, Capital Cost ($2011)": "$76,000"
+        },
+        {
+          "Equipment": "Seal Oil Gas Demister – Low-Quality Gas",
+          "One Centrifugal Compressor, Capital Cost ($2011)": "$9,000",
+          "Centrifugal Compressor (x4) Station, Capital Cost ($2011)": "$9,000"
+        },
+        {
+          "Equipment": "Seal Oil Gas Demister – High-Quality Gas",
+          "One Centrifugal Compressor, Capital Cost ($2011)": "$5,000",
+          "Centrifugal Compressor (x4) Station, Capital Cost ($2011)": "$5,000"
+        },
+        {
+          "Equipment": "Total",
+          "One Centrifugal Compressor, Capital Cost ($2011)": "$33,000",
+          "Centrifugal Compressor (x4) Station, Capital Cost ($2011)": "$90,000"
+        }
+      ],
+      "markdown": "| Equipment | One Centrifugal Compressor, Capital Cost ($2011) | Centrifugal Compressor (x4) Station, Capital Cost ($2011) |\n| --- | --- | --- |\n| Seal Oil Gas Disengagement VesselsA | $19,000 | $76,000 |\n| Seal Oil Gas Demister – Low-Quality Gas | $9,000 | $9,000 |\n| Seal Oil Gas Demister – High-Quality Gas | $5,000 | $5,000 |\n| Total | $33,000 | $90,000 |",
+      "qa_flags": []
+    },
+    {
+      "table_id": "DOC_47CA8E73_P010_TBL004",
+      "source_table_ids": [
+        "DOC_47CA8E73_P010_TBL004"
+      ],
+      "doc_id": "DOC_47CA8E73",
+      "pages": [
+        10
+      ],
+      "caption": "Table 3.4: Default Emission Factor for Centrifugal Compressors with Dry Seals18",
+      "footnotes": [
+        "A Partners should assume their own operating factors for estimating an annual emission factor. Values provided",
+        "are at Standard Conditions (20°C, 101.325 kPa).",
+        "Note: Emission factors are based upon a U.S. onshore context."
+      ],
+      "is_template": false,
+      "headers": [
+        "Source",
+        "Methane Emission FactorA - (scm/minute/ compressor)",
+        "Methane Emission FactorA - (scm/hour/ compressor)",
+        "Methane Emission FactorA - (scf/minute/ compressor)",
+        "Methane Emission FactorA - (scf/hour/ compressor)"
+      ],
+      "records": [
+        {
+          "Source": "Centrifugal compressor with dry seal (“Mitigated”)",
+          "Methane Emission FactorA - (scm/minute/ compressor)": "0.17",
+          "Methane Emission FactorA - (scm/hour/ compressor)": "10.2",
+          "Methane Emission FactorA - (scf/minute/ compressor)": "6.0",
+          "Methane Emission FactorA - (scf/hour/ compressor)": "360"
+        }
+      ],
+      "markdown": "| Source | Methane Emission FactorA - (scm/minute/ compressor) | Methane Emission FactorA - (scm/hour/ compressor) | Methane Emission FactorA - (scf/minute/ compressor) | Methane Emission FactorA - (scf/hour/ compressor) |\n| --- | --- | --- | --- | --- |\n| Centrifugal compressor with dry seal (“Mitigated”) | 0.17 | 10.2 | 6.0 | 360 |",
+      "qa_flags": []
+    }
+  ],
+  "figures": [
+    {
+      "image_id": "DOC_47CA8E73_P002_FIG001",
+      "doc_id": "DOC_47CA8E73",
+      "page": 2,
+      "image_path": "data\\extracted\\figures\\DOC_47CA8E73\\DOC_47CA8E73_P002_FIG001.png",
+      "bbox": [
+        118.0,
+        95.14,
+        493.9,
+        258.34
+      ],
+      "width_px": 1045,
+      "height_px": 454,
+      "caption": "Figure 3.1: Typical Wet Seal Setup 3 Some rings are attached to the rotating shaft, while rings on each side are stationary in the seal housing, pressed against a thin film of oil flowing between the rings to both lubricate and act as a leak barrier. Very little gas escapes through the oil barrier to the atmosphere, but a significant amount of gas can be entrained by the oil on the “inboard” (compressor) side of the seal at the oil interface with high-pressure gas, thus contaminating the seal oil. The large majority of gas entrained with seal oil as it exits the seal is not in solution with the oil; it can be easily disengaged in a small pressure vessel or atmospheric tank. For wet seal compressors, contaminated seal oil must be purged of the entrained gas to maintain viscosity and lubricity before it is recirculated. This is done by routing the seal oil to a tank to disengage gas, and then gravity drain the “dead” seal oil to a seal oil sump from which the seal oil is pumped back to the seals. Both of these seal oil tanks are typically vented to the atmosphere in uncontrolled wet seal compressors. Wet oil seal compressor degassing systems may be configured in a variety of ways. For purposes including mitigation evaluation and annual reporting, Partners should identify the configuration of each compressor within their OGMP operations/assets. Table 3.1 describes some common configurations of wet oil seal compressor degassing systems. For the purposes of the OGMP, Partners will quantify and evaluate for mitigation any of the configurations presented in Table 3.1 that are identified as “unmitigated” for methane emissions, as described in the sections below. Even for “mitigated” configurations, Partners should evaluate the system regularly to ensure that it is functioning properly and minimizing methane emission levels as can be observed by inspecting flare ignition and/or atmospheric vents from the seal oil sump or the seal face of a dry seal using an IR leak imaging camera. Possible equipment failures resulting from improperly functioning systems include an intermediate degassing system malfunction, dry seal malfunction or an extinguished flare.",
+      "ocr_text": "Seal Housing Seal Ol! Intet f jotor ani Shatt Bearing Side “Outboard” 6 Ms Wot ML a TPs - Spinning Shaft ne Seal Oil (Uacenteminsted) | o-.tsminated with (Gas) Liotra 2 1° Tunical WUlat Casal Catiin?",
+      "description": null,
+      "ocr_confidence": 55.97,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_47CA8E73_P012_FIG002",
+      "doc_id": "DOC_47CA8E73",
+      "page": 12,
+      "image_path": "data\\extracted\\figures\\DOC_47CA8E73\\DOC_47CA8E73_P012_FIG002.png",
+      "bbox": [
+        409.71,
+        116.97,
+        544.5,
+        222.43
+      ],
+      "width_px": 375,
+      "height_px": 294,
+      "caption": "Exhibit B – Wet (Oil) Seal Centrifugal that Captures/Recycles Seal Oil Degassing Tank Vent 29",
+      "ocr_text": null,
+      "description": null,
+      "ocr_confidence": 0.0,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_47CA8E73_P012_FIG003",
+      "doc_id": "DOC_47CA8E73",
+      "page": 12,
+      "image_path": "data\\extracted\\figures\\DOC_47CA8E73\\DOC_47CA8E73_P012_FIG003.png",
+      "bbox": [
+        148.6,
+        131.03,
+        361.65,
+        254.17
+      ],
+      "width_px": 593,
+      "height_px": 344,
+      "caption": "Exhibit B – Wet (Oil) Seal Centrifugal that Captures/Recycles Seal Oil Degassing Tank Vent 29",
+      "ocr_text": ", ‘Seal Housing Seal Oil Inlet Process Gas Leaks Through “Inboard” ( WE ) ‘Compressor Side om! ‘Spinning Shatt Motor and Shaft Bearing Side “Outboard” Seal oll arin (oieereoenen. (Contaminated with Gas) ‘Seal oil discharge pressure = 96.3 atm",
+      "description": null,
+      "ocr_confidence": 71.18,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_47CA8E73_P012_FIG004",
+      "doc_id": "DOC_47CA8E73",
+      "page": 12,
+      "image_path": "data\\extracted\\figures\\DOC_47CA8E73\\DOC_47CA8E73_P012_FIG004.png",
+      "bbox": [
+        95.45,
+        341.04,
+        535.2,
+        619.73
+      ],
+      "width_px": 1222,
+      "height_px": 775,
+      "caption": "Exhibit A – Wet (Oil) Seal Centrifugal that Vents Seal Oil Degassing Tank to Atmosphere 28",
+      "ocr_text": "TL —_—_—_—_—_$—_$_——<$_—<__—_—_—_ <_< ——_——_———_————_—_—— * Typical process flow for a Seal Oil Degassing Capture System I ‘Seal Housing Seal Oi inlet uh, Process Gas ‘Leaks Through “Inboard” Labyrinth Seat *Note: New equipment in red* {> Shaft Seal (( oll ULL it ” WI a) Compressor Compressor Side turbine fuel “Inboard” Me Comprebsor scp Boiler Spinning Shat Vatied Seal OW (Uncontarminated) with Gas) ae Critical Orifice pressure > 4OPTIONS Atmospheric Less gas sealoal ‘verted to New fuel pressure seal degassing atmosphere Low pressure fuel oll degassing separator separator eas and demister (\"sour seal oll trap’ . — FLARE PURGE Seal oil drculationpump",
+      "description": null,
+      "ocr_confidence": 66.1,
+      "enrichment_status": "skipped_vlm"
+    },
+    {
+      "image_id": "DOC_47CA8E73_P013_FIG005",
+      "doc_id": "DOC_47CA8E73",
+      "page": 13,
+      "image_path": "data\\extracted\\figures\\DOC_47CA8E73\\DOC_47CA8E73_P013_FIG005.png",
+      "bbox": [
+        64.0,
+        135.12,
+        540.55,
+        425.62
+      ],
+      "width_px": 1325,
+      "height_px": 808,
+      "caption": "Exhibit C – Wet (Oil) Seal Centrifugal Compressor with Wet Seal Replaced With Mechanical (Dry) Seal 30",
+      "ocr_text": "Tandem Rotating Rings with Grooves Very Little ea fe rti(‘( LY Gar Lior — fil Maa il AWC (Fugitive) End * Spinning Process Gas , - Shait Leaks Through / Labyrinth Gas Pressure Between Spring Pushes Stationary Rings Prevents Process Gas Ring Against Rotating Ring From Leaking",
+      "description": null,
+      "ocr_confidence": 68.7,
+      "enrichment_status": "skipped_vlm"
+    }
+  ],
+  "qa_stats": {
+    "raw_count": 4,
+    "stitched_count": 4,
+    "sector_propagations": 0,
+    "vertical_fills": 0,
+    "template_tables": 0
+  }
+}

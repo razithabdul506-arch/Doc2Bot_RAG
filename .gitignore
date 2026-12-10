@@ -7,8 +7,6 @@ __pycache__/
 *.log
 
 # Local corpus, databases, and vector indices
-data/
-*.db
 *.sqlite3
 
 # OS / Editor
