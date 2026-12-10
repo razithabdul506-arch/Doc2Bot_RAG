@@ -1,0 +1,90 @@
+2026-11-26 17:53:56 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-11-26 17:54:00 | WARNING | ogmp_rag.gemini | Gemini key #1 hit rate limit; rotating to key #2 (wait 2.0s)
+2026-11-26 17:54:05 | WARNING | ogmp_rag.gemini | Gemini key #2 hit rate limit; rotating to key #3 (wait 2.0s)
+2026-11-26 17:54:10 | WARNING | ogmp_rag.gemini | Gemini key #3 hit rate limit; rotating to key #1 (wait 2.0s)
+2026-11-26 17:54:12 | WARNING | ogmp_rag.gemini | Gemini key #1 hit rate limit; rotating to key #2 (wait 4.0s)
+2026-11-26 17:54:19 | WARNING | ogmp_rag.gemini | Gemini key #2 hit rate limit; rotating to key #3 (wait 4.0s)
+2026-11-26 17:54:24 | WARNING | ogmp_rag.gemini | Gemini key #3 hit rate limit; rotating to key #1 (wait 4.0s)
+2026-11-26 17:54:28 | ERROR   | ogmp_rag | RAG chat error
+Traceback (most recent call last):
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\pipeline\rag\gemini_client.py", line 82, in _call_with_rotation
+    return fn(client)
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\pipeline\rag\gemini_client.py", line 113, in _invoke
+    resp = client.models.generate_content(
+        model=self.model,
+        contents=prompt,
+        config=config,
+    )
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+        model=model, contents=contents, config=parsed_config_to_call
+    )
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+        model=model, contents=contents, config=call_config
+    )
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\_api_client.py", line 2150, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\.venv\Lib\site-packages\google\genai\errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h35m36.158760398s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '70536s'}]}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\app\main.py", line 190, in rag_chat
+    res = rag_engine.answer(
+        question=req.question,
+    ...<3 lines>...
+        content_type=req.content_type,
+    )
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\pipeline\rag\engine.py", line 105, in answer
+    answer_text = self.gemini.generate_text(
+        prompt=prompt, system_instruction=SYSTEM_PROMPT, temperature=0.1
+    )
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\pipeline\rag\gemini_client.py", line 120, in generate_text
+    return self._call_with_rotation(_invoke)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Abdul Razith\OneDrive\Desktop\DOC2BOT OIL&GAS1\ogmp-doc-rag\pipeline\rag\gemini_client.py", line 99, in _call_with_rotation
+    raise RuntimeError(f"All Gemini API keys exhausted: {last_exc}") from last_exc
+RuntimeError: All Gemini API keys exhausted: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h35m36.158760398s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '70536s'}]}}
+2026-12-08 14:29:55 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-08 15:47:55 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-08 15:53:14 | WARNING | ogmp_rag.gemini | Gemini key #1 hit rate limit; rotating to key #2 (wait 2.0s)
+2026-12-08 15:59:40 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-08 22:31:56 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-09 11:42:18 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-09 12:30:56 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-10 11:19:42 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-10 11:27:51 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
+2026-12-10 16:34:10 | INFO    | ogmp_rag.faiss | Loading embedding model BAAI/bge-small-en-v1.5 on CPU...
