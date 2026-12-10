@@ -1,0 +1,17 @@
+# Secrets & local environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local corpus, databases, and vector indices
+data/
+*.db
+*.sqlite3
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

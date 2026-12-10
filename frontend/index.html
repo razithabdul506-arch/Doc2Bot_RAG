@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OGMP Document-to-Chatbot Pipeline</title>
+  <link rel="stylesheet" href="/css/styles.css?v=5" />
+  <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="header-left">
+      <button id="menu-toggle-btn" class="hamburger-btn" type="button" aria-label="Open navigation menu">&#9776;</button>
+      <div class="brand">
+        <h1>Intelligent Document-to-Chatbot Pipeline</h1>
+        <p id="health-status">CCAC Oil &amp; Gas Methane Partnership (OGMP) Technical Guidance Corpus</p>
+      </div>
+    </div>
+    <span id="active-tab-pill" class="active-tab-pill">1. Documents &amp; Upload</span>
+  </header>
+
+  <div id="sidebar-backdrop" class="sidebar-backdrop hidden"></div>
+  <aside id="sidebar-drawer" class="sidebar-drawer" aria-hidden="true">
+    <div class="sidebar-head">
+      <span>Navigation</span>
+      <button id="menu-close-btn" class="close-btn" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <button class="tab-btn active" data-tab="docs-tab">1. Documents &amp; Upload</button>
+      <button class="tab-btn" data-tab="inspect-tab">2. Extraction Inspector</button>
+      <button class="tab-btn" data-tab="viz-tab">3. Chunk Visualization</button>
+      <button class="tab-btn" data-tab="chat-tab">4. RAG Chatbot</button>
+    </nav>
+  </aside>
+
+  <main class="container">
+    <!-- TAB 1: DOCUMENTS & UPLOAD -->
+    <section id="docs-tab" class="tab-panel active">
+      <div class="panel-header">
+        <h2>Document Corpus &amp; Live PDF Ingestion</h2>
+        <div class="upload-bar">
+          <input type="file" id="pdf-upload-input" accept=".pdf" />
+          <button id="upload-btn" class="btn-primary">Upload &amp; Process PDF</button>
+        </div>
+      </div>
+      <div id="upload-status" class="status-banner hidden"></div>
+
+      <div class="kpi-row" id="corpus-kpis"></div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Doc ID</th>
+              <th>Filename</th>
+              <th>Pages</th>
+              <th>Chars</th>
+              <th>Text Blocks</th>
+              <th>Tables</th>
+              <th>Figures</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="docs-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 2: EXTRACTION INSPECTOR -->
+    <section id="inspect-tab" class="tab-panel">
+      <div class="panel-header">
+        <h2>Multimodal Extraction Inspector</h2>
+        <div class="controls">
+          <label>Document:
+            <select id="inspect-doc-select"></select>
+          </label>
+          <div class="sub-tabs">
+            <button class="sub-btn active" data-sub="inspect-text">Text Blocks</button>
+            <button class="sub-btn" data-sub="inspect-tables">Normalized Tables</button>
+            <button class="sub-btn" data-sub="inspect-figures">Figure Gallery</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="inspect-text" class="sub-panel active"></div>
+      <div id="inspect-tables" class="sub-panel"></div>
+      <div id="inspect-figures" class="sub-panel gallery-grid"></div>
+    </section>
+
+    <!-- TAB 3: CHUNK VISUALIZATION -->
+    <section id="viz-tab" class="tab-panel">
+      <div class="panel-header">
+        <h2>Chunking Strategy Comparison &amp; Modality Visualization</h2>
+      </div>
+
+      <div class="charts-grid">
+        <div class="chart-card">
+          <h3>Chunk Count &amp; Average Token Length by Strategy</h3>
+          <div id="chart-strategy-bar" class="plot-box"></div>
+        </div>
+        <div class="chart-card">
+          <h3>Token Size Distribution (Fixed vs. Recursive vs. Semantic)</h3>
+          <div id="chart-size-hist" class="plot-box"></div>
+        </div>
+        <div class="chart-card">
+          <h3>Modality Breakdown per Document (Text / Table / Image)</h3>
+          <div id="chart-modality-doc" class="plot-box"></div>
+        </div>
+        <div class="chart-card">
+          <h3>Processing Time Comparison (ms)</h3>
+          <div id="chart-runtime" class="plot-box"></div>
+        </div>
+      </div>
+
+      <div class="panel-header" style="margin-top: 28px;">
+        <h2>Interactive Chunk Explorer</h2>
+        <div class="controls">
+          <label>Document:
+            <select id="chunk-doc-select"><option value="">All Documents</option></select>
+          </label>
+          <label>Strategy:
+            <select id="chunk-strategy-select">
+              <option value="recursive">Recursive</option>
+              <option value="semantic">Semantic</option>
+              <option value="fixed">Fixed-Size</option>
+            </select>
+          </label>
+          <label>Modality:
+            <select id="chunk-modality-select">
+              <option value="">All Modalities</option>
+              <option value="text">Text Chunks</option>
+              <option value="table">Table Chunks</option>
+              <option value="image">Image Chunks</option>
+            </select>
+          </label>
+          <button id="load-chunks-btn" class="btn-primary">Inspect Chunks</button>
+        </div>
+      </div>
+      <p id="chunk-count-label" class="muted"></p>
+      <div id="chunk-list" class="chunk-grid"></div>
+    </section>
+
+    <!-- TAB 4: RAG CHATBOT (Bottom-Docked Input) -->
+    <section id="chat-tab" class="tab-panel">
+      <div class="chat-shell">
+        <div class="panel-header">
+          <h2>OGMP Document Assistant</h2>
+        </div>
+
+        <div class="sample-prompts">
+          <button class="pill" data-q="What is the methane emission factor for diaphragm and piston pneumatic pumps in scm/hour/pump?">Pneumatic pump emission factors</button>
+          <button class="pill" data-q="Explain the difference between high-bleed, low-bleed, and intermittent-bleed pneumatic controllers.">High-bleed vs low-bleed controllers</button>
+          <button class="pill" data-q="Which measurement tools are recommended for casinghead gas venting?">Casinghead gas measurement tools</button>
+          <button class="pill" data-q="What are the default emission factors for reciprocating compressor rod packing in Table 4.2?">Reciprocating compressor Table 4.2</button>
+          <button class="pill" data-q="Compare mitigation options for glycol dehydrators and storage tanks.">Compare TGD5 &amp; TGD6 mitigation</button>
+        </div>
+
+        <div id="chat-output" class="chat-output"></div>
+
+        <div class="chat-dock">
+          <div class="chat-input-row">
+            <input type="text" id="chat-input" placeholder="Ask a technical question about the OGMP documents..." />
+            <button id="chat-send-btn" class="btn-primary">Ask Chatbot</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/app.js?v=5"></script>
+</body>
+</html>
